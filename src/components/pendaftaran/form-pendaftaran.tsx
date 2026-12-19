@@ -81,6 +81,7 @@ export function FormPendaftaran({ className }: { className?: string }) {
           label="Jenjang"
           pilihan={JENJANG}
           placeholder="Pilih jenjang"
+          keterangan={{ MTs: "Setara SMP, kelas 7 sampai 9", MA: "Setara SMA, kelas 10 sampai 12" }}
           required
           defaultValue={v.jenjang ?? ""}
           error={g.jenjang}
@@ -92,6 +93,7 @@ export function FormPendaftaran({ className }: { className?: string }) {
           label="Santri"
           pilihan={KATEGORI}
           placeholder="Putra atau putri"
+          keterangan={{ Putra: "Asrama santri putra", Putri: "Asrama santri putri" }}
           required
           defaultValue={v.kategori ?? ""}
           error={g.kategori}

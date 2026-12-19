@@ -254,36 +254,50 @@ type SelectFieldProps = {
   pilihan: readonly string[];
   /** Teks opsi kosong pertama, mis. "Pilih jenjang". */
   placeholder?: string;
+  /** Keterangan kecil per pilihan, tampil di daftar pilihan (browser yang mendukung). */
+  keterangan?: Partial<Record<string, string>>;
   error?: string;
 } & React.ComponentPropsWithoutRef<"select">;
 
-export function SelectField({ id, label, pilihan, placeholder, error, className, ...props }: SelectFieldProps) {
+/*
+ * <select> asli agar tetap ramah keyboard, pembaca layar, dan picker bawaan HP.
+ * Gaya kotak & panah berlaku di semua browser; daftar pilihannya ikut bergaya
+ * kitab di browser yang mendukung `appearance: base-select` (lihat .pilihan di globals.css).
+ */
+export function SelectField({ id, label, pilihan, placeholder, keterangan, error, className, ...props }: SelectFieldProps) {
   return (
     <div className={cn("grid content-start gap-1.5", className)}>
       <label htmlFor={id} className="text-small font-bold">
         {label}
       </label>
-      <select
-        id={id}
-        aria-invalid={error ? true : undefined}
-        aria-describedby={error ? `${id}-error` : undefined}
-        className={cn(
-          "rounded-control border bg-kapur-50 px-3 py-2.5 text-body text-ink",
-          error ? "border-mangsi-500" : "border-tinta-300 hover:border-tinta-500",
-        )}
-        {...props}
-      >
-        {placeholder && (
-          <option value="" disabled>
-            {placeholder}
-          </option>
-        )}
-        {pilihan.map((p) => (
-          <option key={p} value={p}>
-            {p}
-          </option>
-        ))}
-      </select>
+      <div className="pilihan-bungkus relative">
+        <select
+          id={id}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={error ? `${id}-error` : undefined}
+          className={cn(
+            "pilihan w-full rounded-control border bg-kapur-50 py-2.5 pr-11 pl-3.5 text-body text-ink",
+            error ? "border-mangsi-500" : "border-tinta-300 hover:border-tinta-500",
+          )}
+          {...props}
+        >
+          {placeholder && (
+            <option value="" disabled>
+              {placeholder}
+            </option>
+          )}
+          {pilihan.map((p) => (
+            <option key={p} value={p} data-keterangan={keterangan?.[p]}>
+              {p}
+            </option>
+          ))}
+        </select>
+        <span aria-hidden="true" className="pilihan-panah pointer-events-none absolute inset-y-0 right-3 grid place-items-center text-tinta-500">
+          <svg viewBox="0 0 20 20" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+            <path d="m5.5 8 4.5 4.5L14.5 8" />
+          </svg>
+        </span>
+      </div>
       {error && (
         <p id={`${id}-error`} className="text-small text-mangsi-600">
           {error}
