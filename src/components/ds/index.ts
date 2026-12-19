@@ -9,3 +9,4 @@ export * from "./nav-links";
 export * from "./galeri";
 export * from "./lokasi";
 export * from "./whatsapp";
+export * from "./latar-arab";

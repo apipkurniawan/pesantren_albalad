@@ -492,3 +492,18 @@
     }
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Latar tulisan Arab (LatarArab): pemudaran agar konten tetap terbaca */
+/* ------------------------------------------------------------------ */
+@layer components {
+  .latar-arab-pudar-tengah {
+    mask-image: radial-gradient(ellipse 70% 65% at 50% 50%, rgb(0 0 0 / 0.12), #000 100%);
+  }
+  .latar-arab-pudar-kiri {
+    mask-image: linear-gradient(to left, #000 15%, rgb(0 0 0 / 0.1) 70%);
+  }
+  .latar-arab-pudar-kanan {
+    mask-image: linear-gradient(to right, #000 15%, rgb(0 0 0 / 0.1) 70%);
+  }
+}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ButtonLink } from "./button";
 import { Container } from "./layout";
+import { LatarArab } from "./latar-arab";
 import { MobileMenu, NavLinks, type NavItem } from "./nav-links";
 
 export const navUtama: NavItem[] = [
@@ -48,7 +49,8 @@ export function SiteHeader({ items = navUtama }: { items?: NavItem[] }) {
 
 export function SiteFooter({ alamat = "[Alamat resmi pesantren]" }: { alamat?: string }) {
   return (
-    <footer className="bg-tinta-950 py-12 text-tinta-300">
+    <footer className="relative isolate overflow-hidden bg-tinta-950 py-12 text-tinta-300">
+      <LatarArab tone="gelap" seed={4} baris={10} className="opacity-[0.045]" />
       <Container className="grid gap-8 text-small md:grid-cols-[1fr_auto]">
         <div>
           <p className="font-display text-lead font-bold text-kapur-100">Pondok Pesantren Nurul Iman Al Balad</p>

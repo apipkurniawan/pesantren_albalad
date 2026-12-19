@@ -4,6 +4,7 @@ import {
   Container,
   GaleriKegiatan,
   HalamanKitab,
+  LatarArab,
   Heading,
   JadwalHarian,
   KabarList,
@@ -31,7 +32,8 @@ export default function HomePage() {
         {/* Hero: satu-satunya "halaman kitab" di halaman ini */}
         <Section spacing="sm" id="profil">
           <Container>
-            <HalamanKitab className="px-6 py-10 sm:px-10 md:px-14 md:py-14">
+            <HalamanKitab className="isolate px-6 py-10 sm:px-10 md:px-14 md:py-14">
+              <LatarArab fade="tengah" seed={1} />
               <MatanHasyiyah
                 hasyiyah={
                   <>
@@ -74,7 +76,8 @@ export default function HomePage() {
           </Container>
         </Section>
 
-        <Section tone="tinta" id="kegiatan">
+        <Section tone="tinta" id="kegiatan" className="relative isolate overflow-hidden">
+          <LatarArab tone="gelap" fade="kanan" seed={2} baris={60} />
           <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
             <div>
               <Heading reveal>Sehari di pesantren</Heading>
@@ -107,12 +110,13 @@ export default function HomePage() {
           </Container>
         </Section>
 
-        <Section tone="kertas" id="pendaftaran">
+        <Section tone="kertas" id="pendaftaran" className="relative isolate overflow-hidden">
+          <LatarArab fade="kanan" seed={3} baris={40} />
           <Container className="grid gap-10 md:grid-cols-2 md:items-start">
             <div>
               <Heading reveal>Pendaftaran santri baru 2027/2028</Heading>
               <Text reveal={2} className="mt-3 text-tinta-700">
-                Isi data singkat di samping. Panitia akan menghubungi Anda lewat WhatsApp untuk mengirim syarat berkas dan jadwal tes masuk.
+                Isi data singkat berikut. Panitia akan menghubungi Anda lewat WhatsApp untuk mengirim syarat berkas dan jadwal tes masuk.
               </Text>
             </div>
             <div {...reveal("naik", 3)}>
