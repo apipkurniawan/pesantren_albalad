@@ -307,19 +307,59 @@
 @layer components {
   /* Lightbox galeri: muncul membesar pelan; foto baru memudar masuk saat digeser */
   .lightbox[open] {
-    animation: lightbox-masuk 280ms var(--ease-tinta);
+    animation: pudar-masuk 260ms ease-out;
   }
   .lightbox[open]::backdrop {
-    animation: pudar-masuk 280ms ease-out;
+    animation: pudar-masuk 320ms ease-out;
   }
   .lightbox-foto {
-    animation: pudar-masuk 380ms var(--ease-tinta);
+    animation: foto-maju 460ms var(--ease-tinta);
+  }
+  .lightbox-foto[data-arah="mundur"] {
+    animation-name: foto-mundur;
+  }
+  .lightbox-keterangan {
+    animation: keterangan-naik 520ms 80ms var(--ease-tinta) both;
+  }
+  .lightbox-tombol {
+    color: var(--color-kapur-50);
+    background: rgb(255 255 255 / 0.08);
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+    backdrop-filter: blur(6px);
+    transition:
+      background-color 200ms,
+      scale 200ms var(--ease-tinta);
+  }
+  .lightbox-tombol:hover {
+    background: rgb(255 255 255 / 0.18);
+  }
+  /* Pakai properti `scale` (bukan transform) agar tidak menimpa translate Tailwind */
+  .lightbox-tombol:active {
+    scale: 0.94;
+  }
+  .lightbox-thumbs {
+    scrollbar-width: none;
+  }
+  .lightbox-thumbs::-webkit-scrollbar {
+    display: none;
   }
 
-  @keyframes lightbox-masuk {
+  @keyframes foto-maju {
     from {
       opacity: 0;
-      transform: scale(0.96) translateY(0.5rem);
+      transform: translateX(2.5rem) scale(0.97);
+    }
+  }
+  @keyframes foto-mundur {
+    from {
+      opacity: 0;
+      transform: translateX(-2.5rem) scale(0.97);
+    }
+  }
+  @keyframes keterangan-naik {
+    from {
+      opacity: 0;
+      transform: translateY(0.5rem);
     }
   }
   @keyframes pudar-masuk {
