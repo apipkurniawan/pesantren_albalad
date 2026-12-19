@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { reveal } from "./motion";
+import { ProgramItem, type Program } from "./program-kurikulum";
 
 /* ------------------------------------------------------------------ */
 /* ProgramList — daftar program pendidikan                             */
@@ -12,34 +13,13 @@ import { reveal } from "./motion";
  * (istilah yang dipakai santri), nama Indonesia, dan penjelasan.
  */
 
-export type Program = {
-  ar: string;
-  nama: string;
-  deskripsi: string;
-  href?: string;
-};
+export type { Program } from "./program-kurikulum";
 
 export function ProgramList({ items, className }: { items: Program[]; className?: string }) {
   return (
     <ul className={cn("divide-y divide-line border-y border-line", className)}>
       {items.map((p, i) => (
-        <li key={p.nama} {...reveal("naik", i)} className="grid gap-2 py-7 md:grid-cols-[12rem_1fr_auto] md:items-baseline md:gap-8">
-          <span lang="ar" dir="rtl" className="font-arabic text-display-sm text-ink md:text-right">
-            {p.ar}
-          </span>
-          <div>
-            <h3 className="font-display text-lead leading-snug font-bold">{p.nama}</h3>
-            <p className="mt-1 max-w-prose text-body text-ink-muted">{p.deskripsi}</p>
-          </div>
-          {p.href && (
-            <Link
-              href={p.href}
-              className="text-small font-bold text-primary underline decoration-1 underline-offset-4 hover:decoration-2"
-            >
-              Lihat kurikulum
-            </Link>
-          )}
-        </li>
+        <ProgramItem key={p.nama} p={p} urutan={i} />
       ))}
     </ul>
   );

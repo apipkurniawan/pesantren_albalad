@@ -94,32 +94,138 @@ export const fotoProfil: FotoHero = {
   },
 };
 
+/*
+ * Program & kurikulum.
+ * DRAF: daftar kitab, tahapan tahfidz, dan mata pelajaran di bawah ini adalah
+ * contoh umum pesantren salaf-modern, BUKAN kurikulum resmi Nurul Iman Al Balad.
+ * Sesuaikan dengan kurikulum dari pengasuh / bagian pendidikan sebelum situs tayang.
+ */
 export const program: Program[] = [
   {
     ar: "الكتب التراثية",
     nama: "Kajian kitab kuning",
     deskripsi:
       "Santri mengaji fiqih, nahwu, sharaf, dan akhlak dengan metode bandongan dan sorogan, langsung di hadapan ustadz.",
-    href: "#program",
+    kurikulum: {
+      pengantar:
+        "Kitab dipelajari bertahap dari yang paling dasar. Santri MTs memulai dari tingkat awal, santri MA melanjutkan ke tingkat lanjutan.",
+      kelompok: [
+        {
+          judul: "Fiqih",
+          butir: [
+            { nama: "Safinatun Najah", ar: "سفينة النجاة", ket: "Tingkat awal" },
+            { nama: "Fathul Qarib", ar: "فتح القريب", ket: "Tingkat awal" },
+            { nama: "Fathul Mu'in", ar: "فتح المعين", ket: "Tingkat lanjutan" },
+          ],
+        },
+        {
+          judul: "Nahwu & sharaf",
+          butir: [
+            { nama: "Al-Ajurumiyyah", ar: "الآجرومية", ket: "Tingkat awal" },
+            { nama: "Amtsilah Tashrifiyyah", ar: "الأمثلة التصريفية", ket: "Tingkat awal" },
+            { nama: "Al-'Imrithi", ar: "العمريطي", ket: "Tingkat menengah" },
+            { nama: "Alfiyah Ibnu Malik", ar: "ألفية ابن مالك", ket: "Tingkat lanjutan" },
+          ],
+        },
+        {
+          judul: "Akidah, akhlak & hadits",
+          butir: [
+            { nama: "'Aqidatul 'Awam", ar: "عقيدة العوام", ket: "Tingkat awal" },
+            { nama: "Ta'limul Muta'allim", ar: "تعليم المتعلم", ket: "Adab menuntut ilmu" },
+            { nama: "Bulughul Maram", ar: "بلوغ المرام", ket: "Tingkat lanjutan" },
+            { nama: "Tafsir Jalalain", ar: "تفسير الجلالين", ket: "Tingkat lanjutan" },
+          ],
+        },
+      ],
+      catatan:
+        "Metode: bandongan setiap ba'da Maghrib, sorogan setiap sore, dan musyawarah kitab pada belajar malam. Kenaikan tingkat lewat ujian lisan membaca kitab.",
+    },
   },
   {
     ar: "تحفيظ القرآن",
     nama: "Tahfidz Al-Qur'an",
     deskripsi:
       "Setoran hafalan harian dengan target yang disesuaikan kemampuan tiap santri, disertai murajaah bersama.",
-    href: "#program",
+    kurikulum: {
+      pengantar: "Hafalan dibangun di atas bacaan yang benar. Santri baru memulai dari tahsin sebelum menambah hafalan.",
+      kelompok: [
+        {
+          judul: "Bacaan",
+          butir: [
+            { nama: "Tahsin & makharijul huruf", ket: "Memperbaiki bacaan sejak pekan pertama" },
+            { nama: "Tuhfatul Athfal", ar: "تحفة الأطفال", ket: "Dasar ilmu tajwid" },
+            { nama: "Al-Jazariyyah", ar: "الجزرية", ket: "Tajwid lanjutan" },
+          ],
+        },
+        {
+          judul: "Hafalan",
+          butir: [
+            { nama: "Juz 30", ket: "Hafalan awal untuk semua santri" },
+            { nama: "Target pribadi", ket: "Ditetapkan bersama ustadz sesuai kemampuan" },
+            { nama: "Setoran ziyadah", ket: "Setiap pagi ba'da Subuh" },
+          ],
+        },
+        {
+          judul: "Menjaga hafalan",
+          butir: [
+            { nama: "Murajaah harian", ket: "Mengulang hafalan lama bersama kelompok" },
+            { nama: "Tasmi'", ket: "Memperdengarkan hafalan di hadapan penguji" },
+            { nama: "Wisuda tahfidz", ket: "Bagi santri yang menuntaskan target" },
+          ],
+        },
+      ],
+    },
   },
   {
     ar: "اللغة العربية",
     nama: "Bahasa Arab",
     deskripsi: "Percakapan, membaca, dan menulis Arab sebagai bekal memahami kitab tanpa harakat.",
-    href: "#program",
+    kurikulum: {
+      kelompok: [
+        {
+          judul: "Keterampilan",
+          butir: [
+            { nama: "Muhadatsah", ar: "المحادثة", ket: "Percakapan harian di asrama" },
+            { nama: "Qira'ah", ar: "القراءة", ket: "Membaca teks Arab tanpa harakat" },
+            { nama: "Insya'", ar: "الإنشاء", ket: "Menulis karangan sederhana" },
+          ],
+        },
+        {
+          judul: "Pembiasaan",
+          butir: [
+            { nama: "Mufradat harian", ket: "Kosakata baru setiap pagi" },
+            { nama: "Muhadharah", ar: "المحاضرة", ket: "Latihan pidato tiga bahasa tiap pekan" },
+            { nama: "Lomba bahasa", ket: "Pidato, kaligrafi, dan cerdas cermat" },
+          ],
+        },
+      ],
+    },
   },
   {
     ar: "المدرسة",
     nama: "Madrasah formal",
     deskripsi: "Jenjang MTs dan MA dengan kurikulum nasional, ijazah resmi, dan bimbingan masuk perguruan tinggi.",
-    href: "#program",
+    kurikulum: {
+      pengantar: "Madrasah berjalan setiap pagi mengikuti kurikulum Kementerian Agama, sehingga ijazahnya setara SMP dan SMA.",
+      kelompok: [
+        {
+          judul: "MTs, kelas 7 sampai 9",
+          butir: [
+            { nama: "Mapel agama", ket: "Al-Qur'an Hadits, Akidah Akhlak, Fikih, SKI, Bahasa Arab" },
+            { nama: "Mapel umum", ket: "Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, PPKn" },
+            { nama: "Ujian akhir madrasah", ket: "Ijazah resmi MTs" },
+          ],
+        },
+        {
+          judul: "MA, kelas 10 sampai 12",
+          butir: [
+            { nama: "Mapel agama", ket: "Tafsir, Hadits, Ushul Fikih, Ilmu Kalam, Bahasa Arab" },
+            { nama: "Mapel umum & peminatan", ket: "Sesuai Kurikulum Merdeka" },
+            { nama: "Bimbingan kuliah", ket: "Persiapan seleksi PTN dan PTKIN" },
+          ],
+        },
+      ],
+    },
   },
 ];
 

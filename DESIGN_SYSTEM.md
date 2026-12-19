@@ -71,6 +71,7 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `Banner` | `banner.tsx` | Pembuka berbingkai mihrab. Saat ini tidak dipakai di home page (data di `banner`, content/home.ts) |
 | `VisiMisi` | `visi-misi.tsx` | Visi sebagai pernyataan besar, misi berlabel kata kunci Arab (bukan nomor) |
 | `HeroFoto` | `hero-foto.tsx` | Section selebar layar dengan foto latar + gradasi gelap; memasang `data-tone="tinta"` sehingga Text, MaknaGandul, Catatan otomatis berwarna terang. Foto pinjaman wajib `kredit` |
+| `ProgramList` + kurikulum | `content.tsx`, `program-kurikulum.tsx` | Isi `kurikulum` pada program agar "Lihat kurikulum" membuka rincian (kelompok, butir dengan nama Arab opsional, catatan) |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
 | `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
 
