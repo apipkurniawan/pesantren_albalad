@@ -154,6 +154,27 @@
   .daftar-qr b { font-family: var(--display); font-size: 12pt; display: block; line-height: 1.2; }
   .daftar-qr span { font-size: 8.8pt; color: var(--tinta-700); display: block; margin-top: 1mm; }
 
+
+  /* Latar teks Arab samar, seperti halaman kitab di balik konten.
+     Isinya istilah ilmu pesantren (bukan ayat Al-Qur'an), dibuat oleh buat-brosur.mjs */
+  .latar-arab {
+    position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+    padding: 4mm 5mm; font-family: var(--arab); font-size: 15pt; line-height: 2.05;
+    direction: rtl; text-align: justify; text-align-last: justify; color: var(--tinta); opacity: .07;
+  }
+  .latar-arab p { margin: 0; white-space: nowrap; overflow: hidden; }
+  .belakang .latar-arab { color: var(--kertas); opacity: .085; }
+  /* Di sampul, latar memudar di area nama agar judul Arab tidak bersaing */
+  .sampul .latar-arab {
+    opacity: .085;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0 16%, rgb(0 0 0 / .15) 26% 60%, #000 74%);
+            mask-image: linear-gradient(to bottom, #000 0 16%, rgb(0 0 0 / .15) 26% 60%, #000 74%);
+  }
+  .daftar .latar-arab { opacity: .065; }
+  /* Konten selalu di atas latar */
+  .panel > :not(.latar-arab):not(.bingkai):not(.draf) { position: relative; }
+  .sampul .isi { position: relative; }
+
   /* Penanda draf bila alamat website belum final */
   .draf {
     position: absolute; z-index: 5; left: 0; right: 0; top: 0; padding: 1.6mm 4mm; text-align: center;
@@ -186,6 +207,7 @@
 
   <!-- Panel tengah: sampul belakang -->
   <div class="panel belakang">
+    {{LATAR}}
     {{DRAF}}
     <h2>Kenali kami lebih dekat</h2>
     <div class="garis"></div>
@@ -209,6 +231,7 @@
 
   <!-- Panel kanan: sampul depan -->
   <div class="panel sampul">
+    {{LATAR}}
     <div class="bingkai"></div>
     <div class="isi">
       <svg class="ikon" viewBox="0 0 64 64" aria-hidden="true">
@@ -273,6 +296,7 @@
   </div>
 
   <div class="panel daftar">
+    {{LATAR}}
     <h2>Pendaftaran santri baru 2027/2028</h2>
     <span class="tutup">Dibuka sampai <b>30 April 2027</b></span>
     <ol class="langkah">

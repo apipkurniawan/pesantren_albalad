@@ -63,6 +63,17 @@ function cariChrome() {
 // Ikon WhatsApp diambil dari komponen website agar sama persis
 const waPath = fs.readFileSync(path.join(root, "src/components/ds/whatsapp.tsx"), "utf8").match(/d="(M17\.472[^"]+)"/)[1];
 
+// Latar halaman kitab: baris-baris istilah ilmu pesantren (sengaja bukan ayat Al-Qur'an)
+const ISTILAH = ["نُوْرُ الْإِيْمَانِ", "الْعِلْمُ", "الْأَدَبُ", "النَّحْوُ", "الصَّرْفُ", "الْفِقْهُ", "التَّوْحِيْدُ", "الْأَخْلَاقُ", "الْبَلَاغَةُ", "الْحَدِيْثُ", "التَّفْسِيْرُ", "التَّجْوِيْدُ", "الْمَنْطِقُ", "التَّصَوُّفُ", "الْكِتَابُ", "الْمَعْهَدُ", "الطَّالِبُ", "الْأُسْتَاذُ", "الْحِكْمَةُ", "الْبَرَكَةُ"];
+function latarArab(benih, baris = 24, kataPerBaris = 6) {
+  const acak = () => (benih = (benih * 16807) % 2147483647) / 2147483647;
+  const out = [];
+  for (let i = 0; i < baris; i++) {
+    const kata = Array.from({ length: kataPerBaris }, () => ISTILAH[Math.floor(acak() * ISTILAH.length)]);
+    out.push(`<p>${kata.join(" ")}</p>`);
+  }
+  return `<div class="latar-arab" lang="ar" aria-hidden="true">${out.join("")}</div>`;
+}
 const tampil = url.replace(/^https?:\/\//, "");
 const template = fs.readFileSync(path.join(dir, "brosur.html"), "utf8");
 const isi = (mode) =>
@@ -72,6 +83,7 @@ const isi = (mode) =>
     .replaceAll("{{QR_DAFTAR}}", qrSvg(`${url}/#pendaftaran`, { latar: "#FAFBF8" }))
     .replaceAll("{{URL_TAMPIL}}", tampil)
     .replaceAll("{{WA_PATH}}", waPath)
+    .replace(/\{\{LATAR\}\}/g, ((n = 0) => () => latarArab(++n * 7919))()) // pola beda tiap panel, sama di PDF & JPG
     .replaceAll("{{DRAF}}", draf ? `<div class="draf">Draf: QR masih memakai alamat contoh, jangan dicetak</div>` : "");
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "brosur-"));
