@@ -547,3 +547,49 @@
     mask-image: linear-gradient(to right, #000 15%, rgb(0 0 0 / 0.1) 70%);
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Stabilo: sapuan penanda di belakang judul section                   */
+/* ------------------------------------------------------------------ */
+.stabilo {
+  --stabilo: var(--color-kertas-300);
+  /* Ujung sapuan sedikit miring dan tidak rata, seperti spidol stabilo */
+  background-image:
+    linear-gradient(100deg, transparent 0.25em, var(--stabilo) 0.4em, var(--stabilo) calc(100% - 0.35em), transparent calc(100% - 0.15em)),
+    linear-gradient(97deg, transparent 0.5em, var(--stabilo) 0.7em, var(--stabilo) calc(100% - 0.6em), transparent calc(100% - 0.35em));
+  background-repeat: no-repeat;
+  background-size:
+    100% 0.55em,
+    100% 0.14em;
+  background-position:
+    0 92%,
+    0 60%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  margin-inline: -0.18em;
+  padding-inline: 0.18em;
+}
+[data-tone="kertas"] .stabilo {
+  --stabilo: color-mix(in oklab, var(--color-kertas-600) 45%, transparent);
+}
+[data-tone="tinta"] .stabilo {
+  --stabilo: color-mix(in oklab, var(--color-serambi-500) 90%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Stabilo disapukan dari kiri setelah judul selesai "ditulis" */
+  html[data-motion] [data-reveal] .stabilo {
+    transition: background-size 900ms var(--ease-tinta) 550ms;
+  }
+  html[data-motion] [data-reveal]:not([data-inview]) .stabilo {
+    background-size:
+      0% 0.55em,
+      0% 0.14em;
+  }
+}
+
+@media print {
+  .stabilo {
+    background: none;
+  }
+}

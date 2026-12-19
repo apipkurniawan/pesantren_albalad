@@ -71,6 +71,8 @@ type HeadingProps<T extends ElementType> = {
   size?: keyof typeof headingSizes;
   /** Animasi "tulis" saat section masuk layar. */
   reveal?: boolean;
+  /** Sapuan stabilo di belakang teks judul, seperti santri menandai kitab. */
+  stabilo?: boolean;
   className?: string;
   children: ReactNode;
 } & Omit<ComponentPropsWithoutRef<T>, "as" | "className" | "children">;
@@ -80,6 +82,7 @@ export function Heading<T extends ElementType = "h2">({
   as,
   size = "lg",
   reveal,
+  stabilo,
   className,
   children,
   ...props
@@ -87,7 +90,7 @@ export function Heading<T extends ElementType = "h2">({
   const Tag = (as ?? "h2") as ElementType;
   return (
     <Tag className={cn("font-display", headingSizes[size], className)} {...(reveal ? revealProps("tulis") : {})} {...props}>
-      {children}
+      {stabilo ? <span className="stabilo">{children}</span> : children}
     </Tag>
   );
 }

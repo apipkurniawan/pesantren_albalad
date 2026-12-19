@@ -59,7 +59,7 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 
 | Komponen | File | Catatan |
 | --- | --- | --- |
-| `Container`, `Section`, `Heading`, `Text` | `layout.tsx` | `Section tone`: kapur, raised, kertas, tinta |
+| `Container`, `Section`, `Heading`, `Text` | `layout.tsx` | `Section tone`: kapur, raised, kertas, tinta. `Heading stabilo` memberi sapuan stabilo di belakang judul section (warna menyesuaikan tone, disapukan setelah animasi `tulis`) |
 | `Button`, `ButtonLink` | `button.tsx` | primary, secondary, inverse, link |
 | `MaknaGandul`, `HalamanKitab`, `MatanHasyiyah`, `Catatan` | `kitab.tsx` | Elemen khas |
 | `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field`, `SelectField` | `content.tsx` | |

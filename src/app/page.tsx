@@ -65,7 +65,7 @@ export default function HomePage() {
         <Section tone="raised" id="visi-misi">
           <Container>
             <div className="max-w-prose">
-              <Heading reveal>Visi dan misi</Heading>
+              <Heading reveal stabilo>Visi dan misi</Heading>
               <Text reveal={2} className="mt-3">
                 Arah yang dijaga pesantren dalam mendidik setiap santri.
               </Text>
@@ -77,7 +77,7 @@ export default function HomePage() {
         <Section id="program">
           <Container>
             <div className="max-w-prose">
-              <Heading reveal>Yang dipelajari santri</Heading>
+              <Heading reveal stabilo>Yang dipelajari santri</Heading>
               <Text muted reveal={2} className="mt-3">
                 Kitab kuning menjadi inti pendidikan, didampingi hafalan Al-Qur&apos;an dan madrasah formal.
               </Text>
@@ -90,7 +90,7 @@ export default function HomePage() {
           <LatarArab tone="gelap" fade="kanan" seed={2} baris={60} />
           <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
             <div>
-              <Heading reveal>Sehari di pesantren</Heading>
+              <Heading reveal stabilo>Sehari di pesantren</Heading>
               <Text muted reveal={2} className="mt-3">
                 Jadwal harian santri dari sebelum Subuh sampai istirahat malam.
               </Text>
@@ -102,7 +102,7 @@ export default function HomePage() {
         <Section id="galeri">
           <Container>
             <div className="max-w-prose">
-              <Heading reveal>Foto kegiatan santri</Heading>
+              <Heading reveal stabilo>Foto kegiatan santri</Heading>
               <Text muted reveal={2} className="mt-3">
                 Suasana belajar, beribadah, dan hidup bersama di pondok. Pilih foto untuk melihatnya lebih besar.
               </Text>
@@ -113,7 +113,7 @@ export default function HomePage() {
 
         <Section tone="raised" id="kabar">
           <Container>
-            <Heading reveal>Kabar pesantren</Heading>
+            <Heading reveal stabilo>Kabar pesantren</Heading>
             <div className="mt-10">
               <KabarList items={kabar} />
             </div>
@@ -124,7 +124,7 @@ export default function HomePage() {
           <LatarArab fade="kanan" seed={3} baris={40} />
           <Container className="grid gap-10 md:grid-cols-2 md:items-start">
             <div>
-              <Heading reveal>Pendaftaran santri baru 2027/2028</Heading>
+              <Heading reveal stabilo>Pendaftaran santri baru 2027/2028</Heading>
               <Text reveal={2} className="mt-3 text-tinta-700">
                 Isi data singkat berikut. Panitia akan menghubungi Anda lewat WhatsApp untuk mengirim syarat berkas dan jadwal tes masuk.
               </Text>
@@ -138,7 +138,7 @@ export default function HomePage() {
         <Section id="lokasi">
           <Container>
             <div className="max-w-prose">
-              <Heading reveal>Lokasi pesantren</Heading>
+              <Heading reveal stabilo>Lokasi pesantren</Heading>
               <Text muted reveal={2} className="mt-3">
                 Pondok berada di Desa Cihaur, Kecamatan Ciawigebang, Kabupaten Kuningan.
               </Text>
