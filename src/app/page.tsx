@@ -17,10 +17,11 @@ import {
   SiteFooter,
   SiteHeader,
   Text,
+  TombolWhatsApp,
   alamatSingkat,
   reveal,
 } from "@/components/ds";
-import { fotoKegiatan, jadwal, kabar, kutipanHero, lokasi, program } from "@/content/home";
+import { fotoKegiatan, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, program } from "@/content/home";
 
 export default function HomePage() {
   return (
@@ -147,6 +148,7 @@ export default function HomePage() {
         </Section>
       </main>
       <SiteFooter alamat={alamatSingkat(lokasi)} />
+      <TombolWhatsApp kontak={kontakWhatsApp} />
     </>
   );
 }

@@ -1,4 +1,4 @@
-import type { FotoKegiatan, Kabar, KataGandul, Kegiatan, Lokasi, Program } from "@/components/ds";
+import type { FotoKegiatan, Kabar, KataGandul, Kegiatan, KontakWhatsApp, Lokasi, Program } from "@/components/ds";
 
 /*
  * Konten contoh untuk home page. Semua angka, tanggal, dan nama kegiatan
@@ -196,4 +196,11 @@ export const lokasi: Lokasi = {
   petaQuery: "Pondok Pesantren Nurul Iman Al Balad, Cihaur, Ciawigebang, Kuningan",
   koordinat: "-6.9512486,108.5737456",
   petaLink: "https://maps.app.goo.gl/PXzB3ce1KNguLMraA",
+};
+
+/* Kontak WhatsApp untuk tombol melayang di pojok kanan bawah. */
+export const kontakWhatsApp: KontakWhatsApp = {
+  nama: "Ustadz Andi Abdul Aziz",
+  nomor: "6281224782684", // +62 812-2478-2684, format internasional tanpa + dan spasi
+  pesan: "Assalamu'alaikum Ustadz Andi, saya ingin bertanya tentang Pondok Pesantren Nurul Iman Al Balad.",
 };

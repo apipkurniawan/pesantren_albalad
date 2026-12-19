@@ -66,6 +66,7 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `SiteHeader`, `SiteFooter` | `site.tsx` | Header sticky |
 | `GaleriKegiatan` | `galeri.tsx` | Bento grid (`ukuran`: besar, lebar, kecil) + lightbox `<dialog>` |
 | `PetaLokasi`, `alamatSingkat` | `lokasi.tsx` | Alamat rinci + peta Google Maps (lazy), tombol petunjuk arah |
+| `TombolWhatsApp`, `waUrl` | `whatsapp.tsx` | Tombol WhatsApp melayang (data di `kontakWhatsApp`) |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
 | `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
 

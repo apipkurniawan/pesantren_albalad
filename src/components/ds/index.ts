@@ -8,3 +8,4 @@ export * from "./motion-runtime";
 export * from "./nav-links";
 export * from "./galeri";
 export * from "./lokasi";
+export * from "./whatsapp";

@@ -328,3 +328,31 @@
     }
   }
 }
+
+@layer components {
+  /* Tombol WhatsApp: muncul dari bawah setelah hero selesai, lalu berdenyut dua kali */
+  .wa-melayang {
+    animation: wa-muncul 600ms var(--ease-tinta) 1.4s both;
+  }
+  .wa-denyut {
+    opacity: 0;
+    animation: wa-denyut 1.6s ease-out 2.2s 2;
+  }
+
+  @keyframes wa-muncul {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem) scale(0.9);
+    }
+  }
+  @keyframes wa-denyut {
+    from {
+      opacity: 0.55;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(1.8);
+    }
+  }
+}
