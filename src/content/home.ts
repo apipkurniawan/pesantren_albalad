@@ -59,26 +59,41 @@ export const jadwal: Kegiatan[] = [
 ];
 
 export const kabar: Kabar[] = [
+  // {
+  //   tanggal: "12 Desember 2026",
+  //   tanggalISO: "2026-12-12",
+  //   judul: "Pendaftaran santri baru 2027/2028 dibuka",
+  //   ringkasan: "Formulir, syarat berkas, dan jadwal tes masuk untuk jenjang MTs dan MA.",
+  //   href: "#kabar-1",
+  // },
+  // {
+  //   tanggal: "28 November 2026",
+  //   tanggalISO: "2026-11-28",
+  //   judul: "Khataman kitab Alfiyah santri kelas akhir",
+  //   ringkasan: "Santri menyelesaikan hafalan seribu bait nadzam nahwu.",
+  //   href: "#kabar-2",
+  // },
+  // {
+  //   tanggal: "9 November 2026",
+  //   tanggalISO: "2026-11-09",
+  //   judul: "Jadwal kunjungan wali santri semester genap",
+  //   ringkasan: "Kunjungan dibagi per asrama agar tidak bertabrakan dengan jam mengaji.",
+  //   href: "#kabar-3",
+  // },
   {
-    tanggal: "12 Desember 2026",
-    tanggalISO: "2026-12-12",
-    judul: "Pendaftaran santri baru 2027/2028 dibuka",
-    ringkasan: "Formulir, syarat berkas, dan jadwal tes masuk untuk jenjang MTs dan MA.",
-    href: "#kabar-1",
-  },
-  {
-    tanggal: "28 November 2026",
-    tanggalISO: "2026-11-28",
-    judul: "Khataman kitab Alfiyah santri kelas akhir",
-    ringkasan: "Santri menyelesaikan hafalan seribu bait nadzam nahwu.",
-    href: "#kabar-2",
-  },
-  {
-    tanggal: "9 November 2026",
-    tanggalISO: "2026-11-09",
-    judul: "Jadwal kunjungan wali santri semester genap",
-    ringkasan: "Kunjungan dibagi per asrama agar tidak bertabrakan dengan jam mengaji.",
-    href: "#kabar-3",
+    tanggal: "19 Oktober 2024",
+    tanggalISO: "2024-10-19",
+    judul: "Maulid Akbar & santunan yatim piatu Madrasah Nurul Iman",
+    ringkasan:
+      "Peringatan Maulid Nabi 1446 H di Dusun Kramat, Desa Cihaur, dengan siraman rohani oleh K.H. Olan Maulana HB, S.Pd., penampilan dakwah santri, dan santunan anak yatim piatu.",
+    href: "https://www.youtube.com/watch?v=uPFHQtei3Qw",
+    gambar: {
+      src: "https://i.ytimg.com/vi/uPFHQtei3Qw/maxresdefault.jpg",
+      width: 1280,
+      height: 720,
+      alt: "Poster Maulid Akbar & Santunan Yatim Piatu Madrasah Nurul Iman 1446 H, Sabtu 19 Oktober 2024",
+    },
+    video: { label: "Tonton siaran ulang di YouTube" },
   },
 ];
 

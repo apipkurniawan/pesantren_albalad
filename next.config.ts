@@ -7,7 +7,11 @@ const nextConfig: NextConfig = {
   images: {
     // Foto dummy galeri diambil dari Unsplash (src/content/home.ts → fotoKegiatan).
     // Hapus pola ini setelah semua foto diganti foto asli pesantren.
-    remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com", pathname: "/photo-**" }],
+    remotePatterns: [
+      { protocol: "https", hostname: "images.unsplash.com", pathname: "/photo-**" },
+      // Thumbnail video YouTube untuk kabar (src/content/home.ts → kabar)
+      { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" },
+    ],
   },
   turbopack: {
     rules: {
