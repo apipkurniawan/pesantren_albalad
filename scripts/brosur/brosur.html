@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Brosur Pondok Pesantren Nurul Iman Al Balad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700&family=Amiri:wght@400;700&display=block" rel="stylesheet">
+<!--
+  Brosur lipat tiga, A4 mendatar, dua sisi.
+  Lembar 1 (sisi luar): lipatan dalam | sampul belakang | sampul depan
+  Lembar 2 (sisi dalam): tiga panel isi
+  Jangan buka file ini langsung: jalankan `npm run brosur` agar QR code & alamat terisi.
+-->
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --tinta: #16233b; --tinta-700: #2e3d58; --tinta-500: #56637a;
+    --kapur: #f4f5f0; --kapur-50: #fafbf8; --kapur-300: #d9dbd2;
+    --kertas: #f1e3a6; --kertas-100: #f8efc9; --kertas-600: #8a7633;
+    --serambi: #1e5b4f; --serambi-700: #16463d; --serambi-50: #e8f1ee;
+    --mangsi: #a8322d;
+    --display: "Alegreya", Georgia, serif;
+    --sans: "Alegreya Sans", system-ui, sans-serif;
+    --arab: "Amiri", "Geeza Pro", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: var(--sans); color: var(--tinta); font-size: 10pt; line-height: 1.45; background: #8d8f88; }
+
+  .lembar {
+    width: 297mm; height: 210mm; display: grid; grid-template-columns: repeat(3, 99mm);
+    position: relative; overflow: hidden; break-after: page; background: var(--kapur);
+  }
+  .lembar:last-child { break-after: auto; }
+  @media screen { .lembar { margin: 10mm auto; box-shadow: 0 4mm 12mm rgb(0 0 0 / .25); } }
+  /* Mode pratinjau gambar: hanya satu lembar, tanpa jarak */
+  body.hanya-luar .lembar.dalam, body.hanya-dalam .lembar.luar { display: none; }
+  body.hanya-luar, body.hanya-dalam { background: none; }
+  body.hanya-luar .lembar, body.hanya-dalam .lembar { margin: 0; box-shadow: none; }
+
+  .panel { position: relative; padding: 12mm 9.5mm 10mm; display: flex; flex-direction: column; }
+
+  h2 { font-family: var(--display); font-weight: 700; font-size: 17pt; line-height: 1.15; letter-spacing: -.005em; }
+  h3 { font-family: var(--display); font-weight: 700; font-size: 11.5pt; line-height: 1.2; }
+  p + p { margin-top: 2.2mm; }
+  .redup { color: var(--tinta-500); }
+  .kecil { font-size: 8.5pt; }
+  .garis { height: .5mm; width: 16mm; background: var(--mangsi); margin: 3.5mm 0 4mm; }
+  .arab { font-family: var(--arab); direction: rtl; }
+
+  /* Makna gandul: arti kecil miring menggantung di bawah kata Arab */
+  .gandul { display: flex; flex-direction: row-reverse; flex-wrap: wrap; justify-content: flex-end; gap: 1mm 3.6mm; }
+  .gandul .kata { display: inline-flex; flex-direction: column; align-items: center; padding-bottom: 4.6mm; }
+  .gandul .ar { font-family: var(--arab); line-height: 1.35; }
+  .gandul .mk {
+    font-family: var(--display); font-style: italic; font-size: 7.5pt; color: var(--mangsi);
+    transform: rotate(14deg); transform-origin: top left; white-space: nowrap; margin-top: -1mm; margin-left: 2mm;
+  }
+
+  /* ---------- Sisi luar ---------- */
+
+  /* Lipatan dalam: jadwal harian */
+  .jadwal { list-style: none; position: relative; margin-top: 1mm; }
+  .jadwal::before { content: ""; position: absolute; left: 13.4mm; top: 2mm; bottom: 2mm; width: .3mm; background: var(--kapur-300); }
+  .jadwal li { display: grid; grid-template-columns: 11mm 1fr; column-gap: 5mm; padding: 2.3mm 0; position: relative; }
+  .jadwal li::before {
+    content: ""; position: absolute; left: 12.7mm; top: 4mm; width: 1.7mm; height: 1.7mm; border-radius: 50%;
+    background: var(--kapur); border: .35mm solid var(--serambi);
+  }
+  .jadwal time { font-family: var(--display); font-weight: 700; font-size: 10.5pt; font-variant-numeric: tabular-nums; color: var(--serambi); }
+  .jadwal b { font-family: var(--display); font-size: 11pt; display: block; line-height: 1.25; }
+  .jadwal span { font-size: 8.8pt; color: var(--tinta-500); display: block; line-height: 1.3; }
+
+  /* Sampul belakang: kontak + QR */
+  .belakang { background: var(--serambi); color: var(--kapur); }
+  .belakang .redup { color: #c4d6d0; }
+  .belakang h2 { color: var(--kapur-50); }
+  .belakang .garis { background: var(--kertas); }
+  .qr-kartu {
+    background: var(--kapur-50); color: var(--tinta); border-radius: 2.2mm; padding: 4.5mm 4.5mm 4mm;
+    display: grid; justify-items: center; text-align: center; margin: 1mm 0 0;
+    outline: .3mm solid var(--kertas); outline-offset: 1.2mm;
+  }
+  .qr-kartu .qr { width: 50mm; height: 50mm; }
+  .qr-kartu .qr svg { width: 100%; height: 100%; display: block; }
+  .qr-kartu b { font-family: var(--display); font-size: 11pt; margin-top: 2.5mm; }
+  .qr-kartu .url { font-size: 9pt; color: var(--serambi); font-weight: 700; margin-top: .6mm; word-break: break-all; }
+  .alamat { display: grid; grid-template-columns: 20mm 1fr; gap: 1.4mm 3mm; font-size: 9.5pt; margin-top: 9mm; }
+  .alamat dt { font-family: var(--display); font-style: italic; color: var(--kertas); }
+  .wa { display: flex; gap: 3mm; align-items: center; margin-top: auto; padding-top: 4mm; border-top: .3mm solid rgb(255 255 255 / .25); }
+  .wa svg { width: 8mm; height: 8mm; flex: none; fill: var(--kertas); }
+  .wa b { font-family: var(--display); font-size: 12pt; display: block; letter-spacing: .01em; }
+  .wa span { font-size: 8.5pt; }
+
+  /* Sampul depan */
+  .sampul { background: var(--kertas); text-align: center; align-items: center; padding: 9mm; }
+  .bingkai {
+    position: absolute; inset: 6mm; border: .55mm solid rgb(22 35 59 / .6); outline: .25mm solid rgb(22 35 59 / .4);
+    outline-offset: -1.7mm; pointer-events: none;
+  }
+  .sampul .isi { position: relative; height: 100%; width: 100%; display: flex; flex-direction: column; align-items: center; padding: 11mm 6mm 8mm; }
+  .sampul .ikon { width: 17mm; height: 17mm; }
+  .sampul .pp { font-family: var(--display); font-size: 12pt; color: var(--tinta-700); margin-top: 12mm; }
+  .sampul .nama-ar { margin-top: 3mm; }
+  .sampul .nama-ar .gandul { justify-content: center; gap: 1mm 6mm; }
+  .sampul .nama-ar .ar { font-size: 40pt; color: var(--serambi); line-height: 1.25; }
+  .sampul .nama-ar .mk { font-size: 10pt; }
+  .sampul h1 { font-family: var(--display); font-weight: 800; font-size: 30pt; line-height: 1.05; margin-top: 1mm; }
+  .sampul .garis { margin: 7mm auto; }
+  .sampul .tagline { font-family: var(--display); font-style: italic; font-size: 13pt; line-height: 1.35; max-width: 62mm; color: var(--tinta-700); }
+  .sampul .psb {
+    margin-top: auto; background: var(--serambi); color: var(--kapur-50); border-radius: 1.5mm; padding: 3.2mm 5mm 3.5mm; width: 100%;
+  }
+  .sampul .psb small { display: block; font-size: 8.5pt; color: #c4d6d0; }
+  .sampul .psb b { font-family: var(--display); font-size: 13pt; display: block; line-height: 1.2; }
+  .sampul .lokasi { font-size: 8.5pt; color: var(--tinta-700); margin-top: 3mm; }
+
+  /* ---------- Sisi dalam ---------- */
+  .dalam .panel + .panel { border-left: .3mm solid var(--kapur-300); }
+  .tentang { background: var(--kapur-50); }
+  .tentang .gandul { flex-wrap: nowrap; justify-content: space-between; gap: 0 1.5mm; }
+  .tentang .gandul .ar { font-size: 17pt; }
+  .kutipan { margin: auto 0;  padding: 4mm 4mm 3mm; background: var(--kertas-100); border-radius: 1.5mm; border: .3mm solid rgb(138 118 51 / .35); }
+  .kutipan figcaption { font-size: 8.5pt; color: var(--tinta-700); }
+  .catatan { list-style: none; display: grid; gap: 3mm; }
+  .catatan li { display: grid; grid-template-columns: 21mm 1fr; gap: 2.5mm; font-size: 9.3pt; line-height: 1.35; }
+  .catatan b { font-family: var(--display); font-style: italic; font-weight: 500; color: var(--mangsi); }
+
+  .program { background: var(--kapur-50); }
+  .program ul { list-style: none; flex: 1; display: flex; flex-direction: column; margin-top: 1mm; }
+  .program li { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 3mm 0; border-top: .3mm solid var(--kapur-300); }
+  .program li:last-child { border-bottom: .3mm solid var(--kapur-300); }
+  .program .ar { font-size: 19pt; color: var(--serambi); line-height: 1.3; display: block; text-align: right; }
+  .program h3 { margin-bottom: 1.2mm; font-size: 12.5pt; }
+  .program p { font-size: 9.3pt; color: var(--tinta-700); line-height: 1.4; }
+
+  .daftar { background: var(--kertas); }
+  .daftar .tutup { display: inline-block; margin-top: 2mm; font-size: 8.8pt; background: var(--kapur-50); border-radius: 1mm; padding: .9mm 2.5mm; color: var(--tinta-700); }
+  .daftar .tutup b { color: var(--mangsi); }
+  .langkah { list-style: none; counter-reset: l; display: grid; gap: 4.5mm; margin: auto 0; }
+  .langkah li { counter-increment: l; display: grid; grid-template-columns: 7mm 1fr; gap: 3mm; font-size: 9.5pt; line-height: 1.35; }
+  .langkah li::before {
+    content: counter(l); width: 7mm; height: 7mm; border-radius: 50%; display: grid; place-items: center;
+    background: var(--serambi); color: var(--kapur-50); font-family: var(--display); font-weight: 700; font-size: 10pt;
+  }
+  .langkah b { font-family: var(--display); font-size: 11pt; display: block; }
+  .jenjang { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin-bottom: 6mm; }
+  .jenjang div { background: var(--kapur-50); border-radius: 1.2mm; padding: 2.2mm 3mm; }
+  .jenjang b { font-family: var(--display); font-size: 14pt; display: block; color: var(--serambi-700); }
+  .jenjang span { font-size: 8.6pt; color: var(--tinta-500); }
+  .daftar-qr { display: grid; grid-template-columns: 28mm 1fr; gap: 4mm; align-items: center; background: var(--kapur-50); border-radius: 1.5mm; padding: 3mm; }
+  .daftar-qr .qr svg { width: 28mm; height: 28mm; display: block; }
+  .daftar-qr b { font-family: var(--display); font-size: 12pt; display: block; line-height: 1.2; }
+  .daftar-qr span { font-size: 8.8pt; color: var(--tinta-700); display: block; margin-top: 1mm; }
+
+  /* Penanda draf bila alamat website belum final */
+  .draf {
+    position: absolute; z-index: 5; left: 0; right: 0; top: 0; padding: 1.6mm 4mm; text-align: center;
+    background: var(--mangsi); color: #fff; font-size: 8pt; font-weight: 700;
+  }
+</style>
+</head>
+<body class="{{MODE}}">
+
+<!-- ===================== LEMBAR 1: SISI LUAR ===================== -->
+<section class="lembar luar">
+
+  <!-- Panel kiri: lipatan dalam (terlihat pertama saat sampul dibuka) -->
+  <div class="panel">
+    <h2>Sehari di pesantren</h2>
+    <div class="garis"></div>
+    <p class="redup kecil" style="margin-bottom:3mm">Hari santri dimulai sebelum Subuh dan ditutup dengan belajar bersama.</p>
+    <ol class="jadwal">
+      <li><time>03.30</time><div><b>Qiyamul lail</b><span>Shalat malam dan munajat</span></div></li>
+      <li><time>04.30</time><div><b>Shalat Subuh berjamaah</b><span>Dilanjutkan setoran hafalan</span></div></li>
+      <li><time>07.00</time><div><b>Madrasah formal</b><span>Kelas MTs dan MA</span></div></li>
+      <li><time>13.30</time><div><b>Istirahat siang</b></div></li>
+      <li><time>15.30</time><div><b>Ngaji sorogan</b><span>Membaca kitab satu per satu di hadapan ustadz</span></div></li>
+      <li><time>18.15</time><div><b>Maghrib dan ngaji bandongan</b></div></li>
+      <li><time>20.00</time><div><b>Belajar malam</b><span>Musyawarah dan mengulang pelajaran</span></div></li>
+      <li><time>22.00</time><div><b>Istirahat</b></div></li>
+    </ol>
+    <p class="redup kecil" style="margin-top:auto;padding-top:3.5mm;border-top:.3mm solid var(--kapur-300)">Foto kegiatan dan kabar terbaru santri ada di website pesantren.</p>
+  </div>
+
+  <!-- Panel tengah: sampul belakang -->
+  <div class="panel belakang">
+    {{DRAF}}
+    <h2>Kenali kami lebih dekat</h2>
+    <div class="garis"></div>
+    <div class="qr-kartu">
+      <div class="qr">{{QR_WEB}}</div>
+      <b>Pindai untuk membuka website</b>
+      <span class="url">{{URL_TAMPIL}}</span>
+    </div>
+    <dl class="alamat">
+      <dt>Kampung</dt><dd>Kramat, RT 003 / RW 002</dd>
+      <dt>Desa</dt><dd>Cihaur</dd>
+      <dt>Kecamatan</dt><dd>Ciawigebang</dd>
+      <dt>Kabupaten</dt><dd>Kuningan, Jawa Barat</dd>
+    </dl>
+    <p class="redup kecil" style="margin-top:3.5mm;margin-bottom:auto">Di Google Maps, cari “Pondok Pesantren Nurul Iman Al Balad”.</p>
+    <div class="wa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{WA_PATH}}"/></svg>
+      <div><span>Tanya lewat WhatsApp, Ustadz Andi Abdul Aziz</span><b>0812-2478-2684</b></div>
+    </div>
+  </div>
+
+  <!-- Panel kanan: sampul depan -->
+  <div class="panel sampul">
+    <div class="bingkai"></div>
+    <div class="isi">
+      <svg class="ikon" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#1E5B4F"/>
+        <path d="M9 19.5c8-3.2 16.2-2.6 22 2.2V49c-5.8-4.4-14-5-22-2.2z" fill="#F1E3A6"/>
+        <path d="M55 19.5c-8-3.2-16.2-2.6-22 2.2V49c5.8-4.4 14-5 22-2.2z" fill="#F1E3A6"/>
+        <path d="M41.5 17.6h6v15.2l-3-2.6-3 2.6z" fill="#A8322D"/>
+      </svg>
+      <div class="pp">Pondok Pesantren</div>
+      <div class="nama-ar">
+        <div class="gandul" lang="ar">
+          <span class="kata"><span class="ar">نُوْرُ</span><span class="mk" lang="id">cahaya</span></span>
+          <span class="kata"><span class="ar">الْإِيْمَانِ</span><span class="mk" lang="id">iman</span></span>
+        </div>
+      </div>
+      <h1>Nurul Iman<br>Al Balad</h1>
+      <div class="garis"></div>
+      <p class="tagline">Tempat santri mengaji, menghafal, dan belajar hidup bersama</p>
+      <div class="psb">
+        <small>Penerimaan santri baru</small>
+        <b>Tahun ajaran 2027/2028</b>
+      </div>
+      <p class="lokasi">Desa Cihaur, Ciawigebang, Kuningan</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEMBAR 2: SISI DALAM ===================== -->
+<section class="lembar dalam">
+
+  <div class="panel tentang">
+    <h2>Tempat santri mengaji, menghafal, dan belajar hidup bersama</h2>
+    <div class="garis"></div>
+    <p style="margin-bottom:6mm">Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur’an, dan pendidikan formal.</p>
+    <figure class="kutipan">
+      <div class="gandul" lang="ar">
+        <span class="kata"><span class="ar">طَلَبُ</span><span class="mk" lang="id">mencari</span></span>
+        <span class="kata"><span class="ar">الْعِلْمِ</span><span class="mk" lang="id">ilmu</span></span>
+        <span class="kata"><span class="ar">فَرِيضَةٌ</span><span class="mk" lang="id">wajib</span></span>
+        <span class="kata"><span class="ar">عَلَى</span><span class="mk" lang="id">atas</span></span>
+        <span class="kata"><span class="ar">كُلِّ</span><span class="mk" lang="id">setiap</span></span>
+        <span class="kata"><span class="ar">مُسْلِمٍ</span><span class="mk" lang="id">muslim</span></span>
+      </div>
+      <figcaption>“Menuntut ilmu itu wajib bagi setiap muslim.” <span class="redup">HR. Ibnu Majah</span></figcaption>
+    </figure>
+    <ul class="catatan">
+      <li><b>Jenjang</b><span>MTs dan MA, putra dan putri dengan asrama terpisah.</span></li>
+      <li><b>Kunjungan</b><span>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</span></li>
+      <li><b>Cara mengaji</b><span>Bandongan dan sorogan, langsung di hadapan ustadz.</span></li>
+    </ul>
+  </div>
+
+  <div class="panel program">
+    <h2>Yang dipelajari santri</h2>
+    <div class="garis"></div>
+    <ul>
+      <li><span class="ar arab">الكتب التراثية</span><h3>Kajian kitab kuning</h3><p>Fiqih, nahwu, sharaf, dan akhlak dengan metode bandongan dan sorogan.</p></li>
+      <li><span class="ar arab">تحفيظ القرآن</span><h3>Tahfidz Al-Qur’an</h3><p>Setoran hafalan harian dengan target sesuai kemampuan santri, disertai murajaah bersama.</p></li>
+      <li><span class="ar arab">اللغة العربية</span><h3>Bahasa Arab</h3><p>Percakapan, membaca, dan menulis Arab sebagai bekal memahami kitab tanpa harakat.</p></li>
+      <li><span class="ar arab">المدرسة</span><h3>Madrasah formal</h3><p>MTs dan MA berkurikulum nasional, ijazah resmi, dan bimbingan masuk perguruan tinggi.</p></li>
+    </ul>
+  </div>
+
+  <div class="panel daftar">
+    <h2>Pendaftaran santri baru 2027/2028</h2>
+    <span class="tutup">Dibuka sampai <b>30 April 2027</b></span>
+    <ol class="langkah">
+      <li><div><b>Daftar lewat website atau WhatsApp</b>Isi nama wali, nomor WhatsApp, dan data calon santri.</div></li>
+      <li><div><b>Terima syarat berkas</b>Panitia menghubungi Anda dan mengirim jadwal tes masuk.</div></li>
+      <li><div><b>Ikuti tes masuk</b>Datang ke pesantren sesuai jadwal bersama calon santri.</div></li>
+    </ol>
+    <div class="jenjang">
+      <div><b>MTs</b><span>Setara SMP, kelas 7–9</span></div>
+      <div><b>MA</b><span>Setara SMA, kelas 10–12</span></div>
+    </div>
+    <div class="daftar-qr">
+      <div class="qr">{{QR_DAFTAR}}</div>
+      <div><b>Daftar sekarang</b><span>Pindai untuk langsung membuka formulir pendaftaran.</span><span>Atau WhatsApp 0812-2478-2684</span></div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
