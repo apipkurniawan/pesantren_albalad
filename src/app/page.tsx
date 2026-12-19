@@ -20,6 +20,7 @@ import {
   reveal,
 } from "@/components/ds";
 import { FormPendaftaran } from "@/components/pendaftaran/form-pendaftaran";
+import { JsonLdPesantren } from "@/components/seo/json-ld";
 import { fotoKegiatan, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, program } from "@/content/home";
 
 export default function HomePage() {
@@ -133,6 +134,7 @@ export default function HomePage() {
         </Section>
       </main>
       <SiteFooter alamat={alamatSingkat(lokasi)} />
+      <JsonLdPesantren lokasi={lokasi} kontak={kontakWhatsApp} />
       <TombolWhatsApp kontak={kontakWhatsApp} />
     </>
   );
