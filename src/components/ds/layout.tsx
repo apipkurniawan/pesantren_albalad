@@ -1,5 +1,6 @@
 import type { ComponentPropsWithoutRef, ElementType, ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { reveal as revealProps } from "./motion";
 
 /* ------------------------------------------------------------------ */
 /* Container                                                           */
@@ -68,6 +69,8 @@ const headingSizes = {
 type HeadingProps<T extends ElementType> = {
   as?: T;
   size?: keyof typeof headingSizes;
+  /** Animasi "tulis" saat section masuk layar. */
+  reveal?: boolean;
   className?: string;
   children: ReactNode;
 } & Omit<ComponentPropsWithoutRef<T>, "as" | "className" | "children">;
@@ -76,13 +79,14 @@ type HeadingProps<T extends ElementType> = {
 export function Heading<T extends ElementType = "h2">({
   as,
   size = "lg",
+  reveal,
   className,
   children,
   ...props
 }: HeadingProps<T>) {
   const Tag = (as ?? "h2") as ElementType;
   return (
-    <Tag className={cn("font-display", headingSizes[size], className)} {...props}>
+    <Tag className={cn("font-display", headingSizes[size], className)} {...(reveal ? revealProps("tulis") : {})} {...props}>
       {children}
     </Tag>
   );
@@ -98,11 +102,14 @@ const textVariants = {
 type TextProps = ComponentPropsWithoutRef<"p"> & {
   variant?: keyof typeof textVariants;
   muted?: boolean;
+  /** Animasi "naik"; angka = urutan jeda bertingkat. */
+  reveal?: number;
 };
 
-export function Text({ variant = "body", muted, className, ...props }: TextProps) {
+export function Text({ variant = "body", muted, reveal, className, ...props }: TextProps) {
   return (
     <p
+      {...(reveal !== undefined ? revealProps("naik", reveal) : {})}
       className={cn(
         textVariants[variant],
         muted && "text-ink-muted [[data-tone=tinta]_&]:text-tinta-300",

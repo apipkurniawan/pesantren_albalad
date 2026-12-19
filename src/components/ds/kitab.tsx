@@ -1,5 +1,6 @@
 import type { CSSProperties, ComponentPropsWithoutRef, ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { reveal } from "./motion";
 
 /* ------------------------------------------------------------------ */
 /* MaknaGandul — elemen khas design system                              */
@@ -109,12 +110,12 @@ export function MatanHasyiyah({ hasyiyah, children, className }: MatanHasyiyahPr
   );
 }
 
-type CatatanProps = { judul: string; children: ReactNode };
+type CatatanProps = { judul: string; children: ReactNode; /** Urutan jeda animasi. */ urutan?: number };
 
 /** Satu catatan pinggir: judul kecil + isi singkat. */
-export function Catatan({ judul, children }: CatatanProps) {
+export function Catatan({ judul, children, urutan = 0 }: CatatanProps) {
   return (
-    <div className="border-b border-line-kitab/40 py-4 first:pt-0 last:border-b-0">
+    <div {...reveal("naik", urutan)} className="border-b border-line-kitab/40 py-4 first:pt-0 last:border-b-0">
       <p className="font-display text-small font-bold italic text-annotation">{judul}</p>
       <div className="mt-1 text-small text-tinta-700">{children}</div>
     </div>

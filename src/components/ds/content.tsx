@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { reveal } from "./motion";
 
 /* ------------------------------------------------------------------ */
 /* ProgramList — daftar program pendidikan                             */
@@ -20,8 +21,8 @@ export type Program = {
 export function ProgramList({ items, className }: { items: Program[]; className?: string }) {
   return (
     <ul className={cn("divide-y divide-line border-y border-line", className)}>
-      {items.map((p) => (
-        <li key={p.nama} className="grid gap-2 py-7 md:grid-cols-[12rem_1fr_auto] md:items-baseline md:gap-8">
+      {items.map((p, i) => (
+        <li key={p.nama} {...reveal("naik", i)} className="grid gap-2 py-7 md:grid-cols-[12rem_1fr_auto] md:items-baseline md:gap-8">
           <span lang="ar" dir="rtl" className="font-arabic text-display-sm text-ink md:text-right">
             {p.ar}
           </span>
@@ -51,12 +52,15 @@ export type Kegiatan = { waktu: string; nama: string; keterangan?: string };
 
 export function JadwalHarian({ items, className }: { items: Kegiatan[]; className?: string }) {
   return (
-    <ol className={cn("relative border-l border-tinta-500 pl-0", className)}>
-      {items.map((k) => (
-        <li key={k.waktu + k.nama} className="relative grid grid-cols-[5.5rem_1fr] gap-4 py-3 pl-6">
+    <div className={cn("relative", className)}>
+      <span aria-hidden="true" {...reveal("garis-y")} className="absolute inset-y-0 left-0 w-px bg-tinta-500" />
+      <ol>
+      {items.map((k, i) => (
+        <li key={k.waktu + k.nama} {...reveal("naik", i)} className="relative grid grid-cols-[5.5rem_1fr] gap-4 py-3 pl-6">
           <span
             aria-hidden="true"
-            className="absolute top-[1.15rem] -left-[5px] size-[9px] rounded-full bg-kertas-200"
+            {...reveal("titik", i + 2)}
+            className="absolute top-[1.15rem] -left-1 size-[9px] rounded-full bg-kertas-200"
           />
           <time className="font-display text-body font-bold tabular-nums text-kertas-200">{k.waktu}</time>
           <div>
@@ -65,7 +69,8 @@ export function JadwalHarian({ items, className }: { items: Kegiatan[]; classNam
           </div>
         </li>
       ))}
-    </ol>
+      </ol>
+    </div>
   );
 }
 
@@ -78,17 +83,23 @@ export type Kabar = { tanggal: string; tanggalISO: string; judul: string; ringka
 export function KabarList({ items }: { items: Kabar[] }) {
   return (
     <ul className="grid gap-x-10 gap-y-10 md:grid-cols-3">
-      {items.map((k) => (
-        <li key={k.href} className="border-t-2 border-ink pt-4">
-          <time dateTime={k.tanggalISO} className="text-caption text-ink-muted">
-            {k.tanggal}
-          </time>
-          <h3 className="mt-2 font-display text-lead leading-snug font-bold">
-            <Link href={k.href} className="hover:underline hover:decoration-1 hover:underline-offset-4">
-              {k.judul}
-            </Link>
-          </h3>
-          <p className="mt-2 text-small text-ink-muted">{k.ringkasan}</p>
+      {items.map((k, i) => (
+        <li key={k.href} className="relative pt-4">
+          <span aria-hidden="true" {...reveal("garis", i)} className="absolute inset-x-0 top-0 h-0.5 bg-ink" />
+          <div {...reveal("naik", i + 1)}>
+            <time dateTime={k.tanggalISO} className="text-caption text-ink-muted">
+              {k.tanggal}
+            </time>
+            <h3 className="mt-2 font-display text-lead leading-snug font-bold">
+              <Link
+                href={k.href}
+                className="bg-[linear-gradient(currentColor,currentColor)] bg-size-[0%_1px] bg-left-bottom bg-no-repeat transition-[background-size] duration-300 ease-(--ease-tinta) hover:bg-size-[100%_1px]"
+              >
+                {k.judul}
+              </Link>
+            </h3>
+            <p className="mt-2 text-small text-ink-muted">{k.ringkasan}</p>
+          </div>
         </li>
       ))}
     </ul>

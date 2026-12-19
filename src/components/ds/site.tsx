@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { ButtonLink } from "./button";
 import { Container } from "./layout";
-
-export type NavItem = { label: string; href: string };
+import { MobileMenu, NavLinks, type NavItem } from "./nav-links";
 
 export const navUtama: NavItem[] = [
   { label: "Profil", href: "#profil" },
@@ -23,51 +22,20 @@ function Logo() {
   );
 }
 
-/** Header situs. Menu mobile memakai <details>, tanpa JavaScript klien. */
+/** Header sticky. Navigasi desktop memakai scroll-spy; menu mobile memakai <details>. */
 export function SiteHeader({ items = navUtama }: { items?: NavItem[] }) {
   return (
-    <header className="border-b border-line bg-surface">
+    <header className="site-header sticky top-0 z-30 border-b border-line bg-surface">
       <Container className="flex items-center justify-between gap-6 py-4">
         <Logo />
         <nav aria-label="Navigasi utama" className="hidden lg:block">
-          <ul className="flex gap-7 text-small font-medium">
-            {items.map((i) => (
-              <li key={i.href}>
-                <Link href={i.href} className="hover:text-primary">
-                  {i.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <NavLinks items={items} />
         </nav>
         <div className="flex items-center gap-3">
           <ButtonLink href="#pendaftaran" className="hidden! sm:inline-flex!">
             Daftar santri baru
           </ButtonLink>
-          <details className="group relative lg:hidden">
-            <summary className="cursor-pointer list-none rounded-control border border-tinta-300 px-3 py-2 text-small font-bold [&::-webkit-details-marker]:hidden">
-              Menu
-            </summary>
-            <nav
-              aria-label="Navigasi utama"
-              className="absolute right-0 z-20 mt-2 w-56 rounded-control border border-line bg-surface-raised p-2 shadow-[0_8px_24px_-12px_rgb(22_35_59/0.35)]"
-            >
-              <ul className="grid text-body">
-                {items.map((i) => (
-                  <li key={i.href}>
-                    <Link href={i.href} className="block rounded-tag px-3 py-2 hover:bg-kapur-200">
-                      {i.label}
-                    </Link>
-                  </li>
-                ))}
-                <li className="sm:hidden">
-                  <Link href="#pendaftaran" className="block rounded-tag px-3 py-2 font-bold text-primary hover:bg-kapur-200">
-                    Daftar santri baru
-                  </Link>
-                </li>
-              </ul>
-            </nav>
-          </details>
+          <MobileMenu items={items} cta={{ label: "Daftar santri baru", href: "#pendaftaran" }} />
         </div>
       </Container>
     </header>

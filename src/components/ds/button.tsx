@@ -4,7 +4,7 @@ import { cn } from "@/lib/cn";
 
 const base =
   "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-control font-sans font-bold " +
-  "transition-colors duration-150 disabled:pointer-events-none disabled:opacity-50";
+  "transition-[background-color,color,transform] duration-150 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50";
 
 const variants = {
   /** Satu aksi utama per area: "Daftar santri baru". */

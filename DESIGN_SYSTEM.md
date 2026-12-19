@@ -38,8 +38,22 @@ untuk `[lang="ar"]`). Skala 1.25 dari 17px: `text-caption`, `text-small`,
 **Radius** berjenjang: `rounded-tag` 4px, `rounded-control` 6px (tombol,
 input), `rounded-panel` 2px (permukaan besar).
 
-**Motion**: hanya `animate-gantung` pada makna gandul di hero. Menghormati
-`prefers-reduced-motion`.
+**Motion** (`src/components/ds/motion.tsx`): elemen ditandai dengan
+`{...reveal("jenis", urutan)}` dan dijalankan oleh `MotionRuntime` di layout.
+
+| Jenis | Dipakai untuk |
+| --- | --- |
+| `tulis` | Judul section "dituliskan" dari kiri (prop `reveal` pada `Heading`) |
+| `naik` | Paragraf & baris konten (prop `reveal={urutan}` pada `Text`) |
+| `garis` | Garis atas kabar ditarik dari kiri |
+| `garis-y` | Garis waktu jadwal ditarik dari atas |
+| `titik` | Titik jadwal muncul seperti stempel |
+
+Lainnya: makna gandul menggantung dan bingkai kitab "terbuka" saat hero dimuat,
+header sticky yang memadat saat digulir, garis penanda navigasi yang bergeser
+ke section aktif (scroll-spy), smooth scroll antar-section, menu mobile turun,
+dan tombol yang sedikit mengecil saat ditekan. Konten tidak pernah tersembunyi
+bila JS mati atau `prefers-reduced-motion` aktif.
 
 ## Komponen (`src/components/ds`)
 
@@ -49,7 +63,9 @@ input), `rounded-panel` 2px (permukaan besar).
 | `Button`, `ButtonLink` | `button.tsx` | primary, secondary, inverse, link |
 | `MaknaGandul`, `HalamanKitab`, `MatanHasyiyah`, `Catatan` | `kitab.tsx` | Elemen khas |
 | `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field` | `content.tsx` | |
-| `SiteHeader`, `SiteFooter` | `site.tsx` | Menu mobile pakai `<details>`, tanpa JS |
+| `SiteHeader`, `SiteFooter` | `site.tsx` | Header sticky |
+| `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
+| `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
 
 ## Aturan pakai
 
