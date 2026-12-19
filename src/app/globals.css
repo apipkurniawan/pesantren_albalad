@@ -356,3 +356,9 @@
     }
   }
 }
+
+@layer components {
+  .pendaftaran-sukses {
+    animation: pudar-masuk 500ms var(--ease-tinta);
+  }
+}

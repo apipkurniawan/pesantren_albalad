@@ -166,3 +166,52 @@ export function Field({ id, label, hint, error, className, ...props }: FieldProp
     </div>
   );
 }
+
+/* ------------------------------------------------------------------ */
+/* SelectField — pilihan dari daftar (jenjang, putra/putri)            */
+/* ------------------------------------------------------------------ */
+
+type SelectFieldProps = {
+  id: string;
+  label: string;
+  pilihan: readonly string[];
+  /** Teks opsi kosong pertama, mis. "Pilih jenjang". */
+  placeholder?: string;
+  error?: string;
+} & React.ComponentPropsWithoutRef<"select">;
+
+export function SelectField({ id, label, pilihan, placeholder, error, className, ...props }: SelectFieldProps) {
+  return (
+    <div className={cn("grid content-start gap-1.5", className)}>
+      <label htmlFor={id} className="text-small font-bold">
+        {label}
+      </label>
+      <select
+        id={id}
+        aria-invalid={error ? true : undefined}
+        aria-describedby={error ? `${id}-error` : undefined}
+        className={cn(
+          "rounded-control border bg-kapur-50 px-3 py-2.5 text-body text-ink",
+          error ? "border-mangsi-500" : "border-tinta-300 hover:border-tinta-500",
+        )}
+        {...props}
+      >
+        {placeholder && (
+          <option value="" disabled>
+            {placeholder}
+          </option>
+        )}
+        {pilihan.map((p) => (
+          <option key={p} value={p}>
+            {p}
+          </option>
+        ))}
+      </select>
+      {error && (
+        <p id={`${id}-error`} className="text-small text-mangsi-600">
+          {error}
+        </p>
+      )}
+    </div>
+  );
+}

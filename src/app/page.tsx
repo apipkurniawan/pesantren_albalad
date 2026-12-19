@@ -1,9 +1,7 @@
 import {
-  Button,
   ButtonLink,
   Catatan,
   Container,
-  Field,
   GaleriKegiatan,
   HalamanKitab,
   Heading,
@@ -21,6 +19,7 @@ import {
   alamatSingkat,
   reveal,
 } from "@/components/ds";
+import { FormPendaftaran } from "@/components/pendaftaran/form-pendaftaran";
 import { fotoKegiatan, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, program } from "@/content/home";
 
 export default function HomePage() {
@@ -112,26 +111,12 @@ export default function HomePage() {
             <div>
               <Heading reveal>Pendaftaran santri baru 2027/2028</Heading>
               <Text reveal={2} className="mt-3 text-tinta-700">
-                Tinggalkan nomor WhatsApp, panitia akan mengirim formulir dan jadwal tes masuk.
+                Isi data singkat di samping. Panitia akan menghubungi Anda lewat WhatsApp untuk mengirim syarat berkas dan jadwal tes masuk.
               </Text>
             </div>
-            <form {...reveal("naik", 3)} className="grid items-start gap-4 sm:grid-cols-2">
-              <Field id="nama-wali" label="Nama wali santri" autoComplete="name" required />
-              <Field
-                id="wa"
-                label="Nomor WhatsApp"
-                type="tel"
-                inputMode="tel"
-                autoComplete="tel"
-                hint="Contoh: 0812 3456 7890"
-                required
-              />
-              <div className="sm:col-span-2">
-                <Button type="submit" size="lg">
-                  Kirim formulir pendaftaran
-                </Button>
-              </div>
-            </form>
+            <div {...reveal("naik", 3)}>
+              <FormPendaftaran />
+            </div>
           </Container>
         </Section>
 

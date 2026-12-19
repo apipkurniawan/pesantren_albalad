@@ -62,13 +62,16 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `Container`, `Section`, `Heading`, `Text` | `layout.tsx` | `Section tone`: kapur, raised, kertas, tinta |
 | `Button`, `ButtonLink` | `button.tsx` | primary, secondary, inverse, link |
 | `MaknaGandul`, `HalamanKitab`, `MatanHasyiyah`, `Catatan` | `kitab.tsx` | Elemen khas |
-| `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field` | `content.tsx` | |
+| `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field`, `SelectField` | `content.tsx` | |
 | `SiteHeader`, `SiteFooter` | `site.tsx` | Header sticky |
 | `GaleriKegiatan` | `galeri.tsx` | Bento grid (`ukuran`: besar, lebar, kecil) + lightbox `<dialog>` |
 | `PetaLokasi`, `alamatSingkat` | `lokasi.tsx` | Alamat rinci + peta Google Maps (lazy), tombol petunjuk arah |
 | `TombolWhatsApp`, `waUrl` | `whatsapp.tsx` | Tombol WhatsApp melayang (data di `kontakWhatsApp`) |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
 | `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
+
+Formulir pendaftaran (`src/components/pendaftaran/form-pendaftaran.tsx`) terhubung ke
+Google Sheets; panduan pemasangan di `docs/google-sheets-pendaftaran.md`.
 
 ## Aturan pakai
 

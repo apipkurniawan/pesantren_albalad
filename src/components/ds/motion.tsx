@@ -25,6 +25,8 @@ export function reveal(kind: RevealKind, index = 0, style?: CSSProperties) {
   return {
     "data-reveal": kind,
     style: { "--i": index, ...style } as CSSProperties,
+    // data-inview bisa dipasang skrip sebelum hidrasi (fallback lambat); itu disengaja.
+    suppressHydrationWarning: true,
   };
 }
 
