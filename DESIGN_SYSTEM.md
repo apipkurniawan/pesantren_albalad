@@ -1,0 +1,61 @@
+# Design system Pondok Pesantren Al-Balad
+
+Referensi visual hidup ada di `/design-system` (jalankan `npm run dev`).
+
+## Arah visual
+
+Bahan visual diambil dari kitab kuning, bukan dari ornamen "islami" generik
+(pola bintang geometris, gradasi emas). Tiga perangkat khas:
+
+1. **Makna gandul**: arti tiap kata ditulis kecil, miring, menggantung di bawah
+   kata Arab, seperti santri memaknai kitab. Satu kutipan per halaman.
+2. **Halaman kitab**: bingkai garis ganda di atas warna kertas kuning. Satu
+   permukaan per halaman (hero).
+3. **Matan & hasyiyah**: teks utama dengan catatan pinggir berisi info praktis
+   (pendaftaran, jenjang, jadwal kunjungan).
+
+Selain tiga itu, semuanya tenang: rata kiri, garis tipis, tanpa bayangan dekoratif.
+
+## Token (`src/app/globals.css`)
+
+| Warna | Token | Hex | Peran |
+| --- | --- | --- | --- |
+| Tinta | `tinta-900` | `#16233B` | Teks utama, permukaan gelap |
+| Kapur | `kapur-100` | `#F4F5F0` | Latar halaman |
+| Kertas | `kertas-200` | `#F1E3A6` | Halaman kitab, pita pendaftaran |
+| Serambi | `serambi-600` | `#1E5B4F` | Aksi utama, tautan |
+| Mangsi | `mangsi-500` | `#A8322D` | Makna gandul, catatan, galat |
+
+Di komponen, pakai token semantik: `bg-surface`, `bg-surface-kitab`,
+`bg-surface-inverse`, `text-ink`, `text-ink-muted`, `border-line`, `bg-primary`,
+`text-annotation`. Palet bawaan Tailwind dimatikan (`--color-*: initial`).
+
+**Tipografi** (`src/lib/fonts.ts`): Alegreya (`font-display`) untuk judul,
+Alegreya Sans (`font-sans`) untuk isi dan UI, Amiri (`font-arabic`, otomatis
+untuk `[lang="ar"]`). Skala 1.25 dari 17px: `text-caption`, `text-small`,
+`text-body`, `text-lead`, `text-display-sm|md|lg|xl`, `text-arabic`.
+
+**Radius** berjenjang: `rounded-tag` 4px, `rounded-control` 6px (tombol,
+input), `rounded-panel` 2px (permukaan besar).
+
+**Motion**: hanya `animate-gantung` pada makna gandul di hero. Menghormati
+`prefers-reduced-motion`.
+
+## Komponen (`src/components/ds`)
+
+| Komponen | File | Catatan |
+| --- | --- | --- |
+| `Container`, `Section`, `Heading`, `Text` | `layout.tsx` | `Section tone`: kapur, raised, kertas, tinta |
+| `Button`, `ButtonLink` | `button.tsx` | primary, secondary, inverse, link |
+| `MaknaGandul`, `HalamanKitab`, `MatanHasyiyah`, `Catatan` | `kitab.tsx` | Elemen khas |
+| `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field` | `content.tsx` | |
+| `SiteHeader`, `SiteFooter` | `site.tsx` | Menu mobile pakai `<details>`, tanpa JS |
+
+## Aturan pakai
+
+- Satu tombol primary per area; label menyebut hasilnya ("Daftar santri baru").
+- Label dan tag selalu sentence case, tidak huruf kapital semua.
+- Garis waktu bernomor/berjam hanya untuk konten yang memang berurutan.
+- Teks Arab selalu diberi `lang="ar"` dan `dir="rtl"`; `MaknaGandul` wajib
+  diberi `terjemah` agar terbaca pembaca layar.
+- Konten di `src/content/home.ts` adalah contoh; ganti dengan data resmi.
