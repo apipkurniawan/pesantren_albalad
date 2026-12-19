@@ -6,6 +6,7 @@ import { MobileMenu, NavLinks, type NavItem } from "./nav-links";
 
 export const navUtama: NavItem[] = [
   { label: "Profil", href: "#profil" },
+  { label: "Visi misi", href: "#visi-misi" },
   { label: "Program", href: "#program" },
   { label: "Kegiatan santri", href: "#kegiatan" },
   { label: "Galeri", href: "#galeri" },

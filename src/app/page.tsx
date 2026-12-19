@@ -3,7 +3,7 @@ import {
   Catatan,
   Container,
   GaleriKegiatan,
-  HalamanKitab,
+  HeroFoto,
   LatarArab,
   Heading,
   JadwalHarian,
@@ -17,50 +17,60 @@ import {
   SiteHeader,
   Text,
   TombolWhatsApp,
+  VisiMisi,
   alamatSingkat,
   reveal,
 } from "@/components/ds";
 import { FormPendaftaran } from "@/components/pendaftaran/form-pendaftaran";
 import { JsonLdPesantren } from "@/components/seo/json-ld";
-import { fotoKegiatan, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, program } from "@/content/home";
+import { fotoKegiatan, fotoProfil, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, misi, program, visi } from "@/content/home";
 
 export default function HomePage() {
   return (
     <>
       <SiteHeader />
       <main className="flex-1">
-        {/* Hero: satu-satunya "halaman kitab" di halaman ini */}
-        <Section spacing="sm" id="profil">
+        {/* Profil: teks di atas foto pesantren selebar layar */}
+        <HeroFoto id="profil" foto={fotoProfil}>
           <Container>
-            <HalamanKitab className="isolate px-6 py-10 sm:px-10 md:px-14 md:py-14">
-              <LatarArab fade="tengah" seed={1} />
-              <MatanHasyiyah
-                hasyiyah={
-                  <>
-                    <Catatan judul="Pendaftaran" urutan={4}>Santri baru 2027/2028 dibuka sampai 30 April 2027.</Catatan>
-                    <Catatan judul="Jenjang" urutan={5}>MTs dan MA, putra dan putri dengan asrama terpisah.</Catatan>
-                    <Catatan judul="Kunjungan" urutan={6}>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</Catatan>
-                  </>
-                }
-              >
-                <Heading as="h1" size="xl" reveal className="max-w-[18ch]">
-                  Tempat santri mengaji, menghafal, dan belajar hidup bersama
-                </Heading>
-                <Text variant="lead" reveal={2} className="mt-5 text-tinta-700">
-                  Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur&apos;an,
-                  dan pendidikan formal.
-                </Text>
-                <MaknaGandul {...kutipanHero} animate className="mt-10" />
-                <div {...reveal("naik", 9)} className="mt-8 flex flex-wrap gap-3">
-                  <ButtonLink href="#pendaftaran" size="lg">
-                    Daftar santri baru
-                  </ButtonLink>
-                  <ButtonLink href="#program" size="lg" variant="secondary">
-                    Lihat program
-                  </ButtonLink>
-                </div>
-              </MatanHasyiyah>
-            </HalamanKitab>
+            <MatanHasyiyah
+              hasyiyah={
+                <>
+                  <Catatan judul="Pendaftaran" urutan={4}>Santri baru 2027/2028 dibuka sampai 30 April 2027.</Catatan>
+                  <Catatan judul="Jenjang" urutan={5}>MTs dan MA, putra dan putri dengan asrama terpisah.</Catatan>
+                  <Catatan judul="Kunjungan" urutan={6}>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</Catatan>
+                </>
+              }
+            >
+              <Heading as="h1" size="xl" reveal className="max-w-[18ch] text-kapur-50">
+                Tempat santri mengaji, menghafal, dan belajar hidup bersama
+              </Heading>
+              <Text variant="lead" reveal={2} className="mt-5 max-w-[46ch] text-kapur-200">
+                Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur&apos;an,
+                dan pendidikan formal.
+              </Text>
+              <MaknaGandul {...kutipanHero} animate className="mt-10" />
+              <div {...reveal("naik", 9)} className="mt-8 flex flex-wrap gap-3">
+                <ButtonLink href="#pendaftaran" size="lg" variant="inverse">
+                  Daftar santri baru
+                </ButtonLink>
+                <ButtonLink href="#program" size="lg" className="border border-kapur-100/60 text-kapur-50 hover:bg-kapur-50/10">
+                  Lihat program
+                </ButtonLink>
+              </div>
+            </MatanHasyiyah>
+          </Container>
+        </HeroFoto>
+
+        <Section tone="raised" id="visi-misi">
+          <Container>
+            <div className="max-w-prose">
+              <Heading reveal>Visi dan misi</Heading>
+              <Text reveal={2} className="mt-3">
+                Arah yang dijaga pesantren dalam mendidik setiap santri.
+              </Text>
+            </div>
+            <VisiMisi visi={visi} misi={misi} className="mt-12" />
           </Container>
         </Section>
 

@@ -68,6 +68,9 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `PetaLokasi`, `alamatSingkat` | `lokasi.tsx` | Alamat rinci + peta Google Maps (lazy), tombol petunjuk arah |
 | `TombolWhatsApp`, `waUrl` | `whatsapp.tsx` | Tombol WhatsApp melayang (data di `kontakWhatsApp`) |
 | `LatarArab` | `latar-arab.tsx` | Tulisan Arab samar bergaya halaman kitab di balik section (`tone` terang/gelap, `fade` tengah/kiri/kanan). Induk wajib `relative isolate`. Isinya istilah ilmu, bukan ayat. Pakai hemat: hero, kegiatan, pendaftaran, footer |
+| `Banner` | `banner.tsx` | Pembuka berbingkai mihrab. Saat ini tidak dipakai di home page (data di `banner`, content/home.ts) |
+| `VisiMisi` | `visi-misi.tsx` | Visi sebagai pernyataan besar, misi berlabel kata kunci Arab (bukan nomor) |
+| `HeroFoto` | `hero-foto.tsx` | Section selebar layar dengan foto latar + gradasi gelap; memasang `data-tone="tinta"` sehingga Text, MaknaGandul, Catatan otomatis berwarna terang. Foto pinjaman wajib `kredit` |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
 | `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
 

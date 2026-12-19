@@ -44,7 +44,7 @@ export function MaknaGandul({
           <span key={i} className="inline-flex flex-col items-center pb-8">
             <span
               className={cn(
-                "font-arabic text-ink",
+                "font-arabic text-ink [[data-tone=tinta]_&]:text-kapur-50",
                 size === "lg" ? "text-arabic sm:text-[2.5rem]" : "text-display-sm",
               )}
             >
@@ -57,7 +57,7 @@ export function MaknaGandul({
               style={{ "--gandul-angle": "14deg", animationDelay: `${300 + i * 90}ms` } as CSSProperties}
               className={cn(
                 "-mt-1 origin-top-left rotate-(--gandul-angle) whitespace-nowrap",
-                "font-display text-caption italic text-annotation",
+                "font-display text-caption italic text-annotation [[data-tone=tinta]_&]:text-kertas-200",
                 animate && "animate-gantung",
               )}
             >
@@ -67,7 +67,7 @@ export function MaknaGandul({
         ))}
       </blockquote>
       {(terjemah || sumber) && (
-        <figcaption className="mt-2 text-small text-ink-muted">
+        <figcaption className="mt-2 text-small text-ink-muted [[data-tone=tinta]_&]:text-kapur-200">
           {terjemah && <span>“{terjemah}”</span>}
           {sumber && <span className="block text-caption">{sumber}</span>}
         </figcaption>
@@ -103,7 +103,7 @@ export function MatanHasyiyah({ hasyiyah, children, className }: MatanHasyiyahPr
   return (
     <div className={cn("grid gap-10 lg:grid-cols-[15rem_1fr] lg:gap-0", className)}>
       <div className="order-1 lg:order-2 lg:pl-12">{children}</div>
-      <aside className="order-2 border-t border-line-kitab pt-6 lg:order-1 lg:border-t-0 lg:border-r lg:pt-0 lg:pr-8">
+      <aside className="order-2 border-t border-line-kitab pt-6 lg:order-1 lg:border-t-0 lg:border-r lg:pt-0 lg:pr-8 [[data-tone=tinta]_&]:border-kapur-100/25">
         {hasyiyah}
       </aside>
     </div>
@@ -115,9 +115,9 @@ type CatatanProps = { judul: string; children: ReactNode; /** Urutan jeda animas
 /** Satu catatan pinggir: judul kecil + isi singkat. */
 export function Catatan({ judul, children, urutan = 0 }: CatatanProps) {
   return (
-    <div {...reveal("naik", urutan)} className="border-b border-line-kitab/40 py-4 first:pt-0 last:border-b-0">
-      <p className="font-display text-small font-bold italic text-annotation">{judul}</p>
-      <div className="mt-1 text-small text-tinta-700">{children}</div>
+    <div {...reveal("naik", urutan)} className="border-b border-line-kitab/40 py-4 first:pt-0 last:border-b-0 [[data-tone=tinta]_&]:border-kapur-100/20">
+      <p className="font-display text-small font-bold italic text-annotation [[data-tone=tinta]_&]:text-kertas-200">{judul}</p>
+      <div className="mt-1 text-small text-tinta-700 [[data-tone=tinta]_&]:text-kapur-200">{children}</div>
     </div>
   );
 }

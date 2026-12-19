@@ -1,4 +1,4 @@
-import type { FotoKegiatan, Kabar, KataGandul, Kegiatan, KontakWhatsApp, Lokasi, Program } from "@/components/ds";
+import type { FotoBanner, FotoHero, FotoKegiatan, Kabar, KataGandul, Kegiatan, KontakWhatsApp, Lokasi, Misi, Program } from "@/components/ds";
 
 /*
  * Konten contoh untuk home page. Semua angka, tanggal, dan nama kegiatan
@@ -16,6 +16,82 @@ export const kutipanHero: { kata: KataGandul[]; terjemah: string; sumber: string
   ],
   terjemah: "Menuntut ilmu itu wajib bagi setiap muslim.",
   sumber: "HR. Ibnu Majah",
+};
+
+/*
+ * Banner pembuka. Isi `foto` dengan foto asli pesantren (mis. gedung atau santri
+ * mengaji) untuk mengganti kaligrafi di bingkai mihrab:
+ *   foto: { src: "/foto/banner.jpg", width: 1200, height: 1500, alt: "…" }
+ * Foto potret (tegak) paling pas; taruh file di public/foto/.
+ */
+export const banner: {
+  pengantar: string;
+  nama: [string, string];
+  namaAr: KataGandul[];
+  deskripsi: string;
+  foto?: FotoBanner;
+} = {
+  pengantar: "Pondok Pesantren",
+  nama: ["Nurul Iman", "Al Balad"],
+  namaAr: [
+    { ar: "نُوْرُ", makna: "cahaya" },
+    { ar: "الْإِيْمَانِ", makna: "iman" },
+  ],
+  deskripsi: "Mengaji kitab kuning, menghafal Al-Qur'an, dan bersekolah formal MTs dan MA dalam satu lingkungan pesantren.",
+};
+
+/*
+ * DRAF visi & misi: ditulis sebagai contoh, BUKAN teks resmi pesantren.
+ * Ganti dengan visi & misi resmi dari pengasuh/yayasan sebelum situs tayang.
+ */
+export const visi =
+  "Melahirkan santri yang alim, beramal, dan berakhlakul karimah, berpegang pada tradisi ulama salaf, serta siap berkhidmah kepada umat.";
+
+export const misi: Misi[] = [
+  {
+    ar: "العلم",
+    judul: "Menjaga tradisi keilmuan pesantren",
+    isi: "Menyelenggarakan pengajian kitab kuning dengan metode bandongan dan sorogan di bawah bimbingan para ustadz.",
+  },
+  {
+    ar: "القرآن",
+    judul: "Mencintai dan menghafal Al-Qur'an",
+    isi: "Membimbing santri membaca dengan tajwid yang benar, menghafal, dan memahami kandungan Al-Qur'an.",
+  },
+  {
+    ar: "الأدب",
+    judul: "Menanamkan adab dan akhlak",
+    isi: "Membiasakan disiplin, kesederhanaan, dan kemandirian melalui kehidupan berasrama sehari-hari.",
+  },
+  {
+    ar: "المدرسة",
+    judul: "Memadukan pesantren dan madrasah",
+    isi: "Menyelenggarakan pendidikan formal MTs dan MA agar santri berijazah resmi dan siap melanjutkan studi.",
+  },
+  {
+    ar: "الخدمة",
+    judul: "Menyiapkan santri berkhidmah",
+    isi: "Melatih santri berdakwah, memimpin, dan bermanfaat bagi masyarakat di lingkungannya.",
+  },
+];
+
+/*
+ * Foto latar bagian profil (paling atas).
+ * SEMENTARA: foto DUMMY dari Unsplash (Unsplash License) yang menampilkan
+ * Pondok Pesantren Ummul Quro, Balikpapan, BUKAN Nurul Iman Al Balad.
+ * Ganti dengan foto asli pesantren (lanskap, min. 2000 px lebar) sebelum situs tayang:
+ * taruh di public/foto/profil.jpg, ubah `src`, `width`, `height`, `alt`, lalu hapus `kredit`.
+ */
+export const fotoProfil: FotoHero = {
+  src: "https://images.unsplash.com/photo-1702927144331-6baa4087b81e?w=2400&q=80&fm=jpg",
+  width: 2400,
+  height: 1800,
+  alt: "Kompleks pesantren dengan masjid berkubah di tengah perkampungan saat matahari terbit",
+  fokus: "60% 45%",
+  kredit: {
+    teks: "Foto sementara: Ummul Quro, Balikpapan, oleh Muhammad Azzam (Unsplash)",
+    url: "https://unsplash.com/photos/an-aerial-view-of-a-large-white-building-P9tBEsmgyNs",
+  },
 };
 
 export const program: Program[] = [
