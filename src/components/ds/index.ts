@@ -6,3 +6,5 @@ export * from "./site";
 export * from "./motion";
 export * from "./motion-runtime";
 export * from "./nav-links";
+export * from "./galeri";
+export * from "./lokasi";

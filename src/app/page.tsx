@@ -4,20 +4,23 @@ import {
   Catatan,
   Container,
   Field,
+  GaleriKegiatan,
   HalamanKitab,
   Heading,
   JadwalHarian,
   KabarList,
   MaknaGandul,
   MatanHasyiyah,
+  PetaLokasi,
   ProgramList,
   Section,
   SiteFooter,
   SiteHeader,
   Text,
+  alamatSingkat,
   reveal,
 } from "@/components/ds";
-import { jadwal, kabar, kutipanHero, program } from "@/content/home";
+import { fotoKegiatan, jadwal, kabar, kutipanHero, lokasi, program } from "@/content/home";
 
 export default function HomePage() {
   return (
@@ -41,7 +44,7 @@ export default function HomePage() {
                   Tempat santri mengaji, menghafal, dan belajar hidup bersama
                 </Heading>
                 <Text variant="lead" reveal={2} className="mt-5 text-tinta-700">
-                  Pondok Pesantren Al-Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur&apos;an,
+                  Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur&apos;an,
                   dan pendidikan formal.
                 </Text>
                 <MaknaGandul {...kutipanHero} animate className="mt-10" />
@@ -82,6 +85,18 @@ export default function HomePage() {
           </Container>
         </Section>
 
+        <Section id="galeri">
+          <Container>
+            <div className="max-w-prose">
+              <Heading reveal>Foto kegiatan santri</Heading>
+              <Text muted reveal={2} className="mt-3">
+                Suasana belajar, beribadah, dan hidup bersama di pondok. Pilih foto untuk melihatnya lebih besar.
+              </Text>
+            </div>
+            <GaleriKegiatan items={fotoKegiatan} className="mt-12" />
+          </Container>
+        </Section>
+
         <Section tone="raised" id="kabar">
           <Container>
             <Heading reveal>Kabar pesantren</Heading>
@@ -92,7 +107,7 @@ export default function HomePage() {
         </Section>
 
         <Section tone="kertas" id="pendaftaran">
-          <Container className="grid gap-10 md:grid-cols-2 md:items-start" id="kontak">
+          <Container className="grid gap-10 md:grid-cols-2 md:items-start">
             <div>
               <Heading reveal>Pendaftaran santri baru 2027/2028</Heading>
               <Text reveal={2} className="mt-3 text-tinta-700">
@@ -118,8 +133,20 @@ export default function HomePage() {
             </form>
           </Container>
         </Section>
+
+        <Section id="lokasi">
+          <Container>
+            <div className="max-w-prose">
+              <Heading reveal>Lokasi pesantren</Heading>
+              <Text muted reveal={2} className="mt-3">
+                Pondok berada di Desa Cihaur, Kecamatan Ciawigebang, Kabupaten Kuningan.
+              </Text>
+            </div>
+            <PetaLokasi lokasi={lokasi} className="mt-12" />
+          </Container>
+        </Section>
       </main>
-      <SiteFooter />
+      <SiteFooter alamat={alamatSingkat(lokasi)} />
     </>
   );
 }

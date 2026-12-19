@@ -7,17 +7,21 @@ export const navUtama: NavItem[] = [
   { label: "Profil", href: "#profil" },
   { label: "Program", href: "#program" },
   { label: "Kegiatan santri", href: "#kegiatan" },
+  { label: "Galeri", href: "#galeri" },
   { label: "Kabar", href: "#kabar" },
-  { label: "Kontak", href: "#kontak" },
+  { label: "Lokasi", href: "#lokasi" },
 ];
 
 function Logo() {
   return (
-    <Link href="/" className="flex shrink-0 items-baseline gap-2.5 whitespace-nowrap">
-      <span lang="ar" dir="rtl" className="font-arabic text-display-sm leading-none text-primary">
-        البلد
+    <Link href="/" aria-label="Pondok Pesantren Nurul Iman Al Balad, beranda" className="flex shrink-0 items-center gap-3 whitespace-nowrap">
+      <span lang="ar" dir="rtl" aria-hidden="true" className="hidden font-arabic text-display-sm leading-none text-primary min-[400px]:block">
+        نور الإيمان
       </span>
-      <span className="font-display text-lead font-bold leading-none">Al-Balad</span>
+      <span className="grid leading-none" aria-hidden="true">
+        <span className="text-caption text-ink-muted">Pondok Pesantren</span>
+        <span className="mt-0.5 font-display text-body font-bold sm:text-lead">Nurul Iman Al Balad</span>
+      </span>
     </Link>
   );
 }
@@ -42,13 +46,13 @@ export function SiteHeader({ items = navUtama }: { items?: NavItem[] }) {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ alamat = "[Alamat resmi pesantren]" }: { alamat?: string }) {
   return (
     <footer className="bg-tinta-950 py-12 text-tinta-300">
       <Container className="grid gap-8 text-small md:grid-cols-[1fr_auto]">
         <div>
-          <p className="font-display text-lead font-bold text-kapur-100">Pondok Pesantren Al-Balad</p>
-          <p className="mt-2 max-w-prose">[Alamat resmi pesantren]</p>
+          <p className="font-display text-lead font-bold text-kapur-100">Pondok Pesantren Nurul Iman Al Balad</p>
+          <address className="mt-2 max-w-prose not-italic">{alamat}</address>
         </div>
         <ul className="grid gap-1.5">
           {navUtama.map((i) => (

@@ -20,7 +20,7 @@ import {
 import { jadwal, kabar, kutipanHero, program } from "@/content/home";
 
 export const metadata: Metadata = {
-  title: "Design system — Al-Balad",
+  title: "Design system — Nurul Iman Al Balad",
   robots: { index: false },
 };
 
@@ -61,7 +61,7 @@ export default function DesignSystemPage() {
       <Section spacing="sm">
         <Container>
           <Heading as="h1" size="xl">
-            Design system Al-Balad
+            Design system Nurul Iman Al Balad
           </Heading>
           <Text variant="lead" muted className="mt-4">
             Token, tipografi, dan komponen untuk home page pesantren. Bahan visualnya diambil dari kitab kuning:

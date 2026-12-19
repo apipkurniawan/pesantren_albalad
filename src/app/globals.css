@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Design system — Pondok Pesantren Al-Balad
+ * Design system — Pondok Pesantren Nurul Iman Al Balad
  * -----------------------------------------
  * Bahan visual diambil dari dunia pesantren sendiri:
  *  - tinta   : tinta hitam-biru untuk menulis makna di kitab
@@ -301,5 +301,30 @@
   }
   html[data-scrolled] .site-header > div {
     padding-block: 0.625rem;
+  }
+}
+
+@layer components {
+  /* Lightbox galeri: muncul membesar pelan; foto baru memudar masuk saat digeser */
+  .lightbox[open] {
+    animation: lightbox-masuk 280ms var(--ease-tinta);
+  }
+  .lightbox[open]::backdrop {
+    animation: pudar-masuk 280ms ease-out;
+  }
+  .lightbox-foto {
+    animation: pudar-masuk 380ms var(--ease-tinta);
+  }
+
+  @keyframes lightbox-masuk {
+    from {
+      opacity: 0;
+      transform: scale(0.96) translateY(0.5rem);
+    }
+  }
+  @keyframes pudar-masuk {
+    from {
+      opacity: 0;
+    }
   }
 }

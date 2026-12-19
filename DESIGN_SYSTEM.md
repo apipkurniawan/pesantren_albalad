@@ -1,4 +1,4 @@
-# Design system Pondok Pesantren Al-Balad
+# Design system Pondok Pesantren Nurul Iman Al Balad
 
 Referensi visual hidup ada di `/design-system` (jalankan `npm run dev`).
 
@@ -64,6 +64,8 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `MaknaGandul`, `HalamanKitab`, `MatanHasyiyah`, `Catatan` | `kitab.tsx` | Elemen khas |
 | `ProgramList`, `JadwalHarian`, `KabarList`, `Tag`, `Field` | `content.tsx` | |
 | `SiteHeader`, `SiteFooter` | `site.tsx` | Header sticky |
+| `GaleriKegiatan` | `galeri.tsx` | Bento grid (`ukuran`: besar, lebar, kecil) + lightbox `<dialog>` |
+| `PetaLokasi`, `alamatSingkat` | `lokasi.tsx` | Alamat rinci + peta Google Maps (lazy), tombol petunjuk arah |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |
 | `reveal`, `MotionRuntime` | `motion.tsx`, `motion-runtime.tsx` | Animasi saat pindah section |
 
@@ -75,3 +77,6 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 - Teks Arab selalu diberi `lang="ar"` dan `dir="rtl"`; `MaknaGandul` wajib
   diberi `terjemah` agar terbaca pembaca layar.
 - Konten di `src/content/home.ts` adalah contoh; ganti dengan data resmi.
+- Foto kegiatan (`fotoKegiatan`) masih foto **dummy dari Unsplash**, bukan santri
+  Nurul Iman Al Balad. Ganti dengan foto asli di `public/foto/kegiatan/` sebelum tayang,
+  hapus `kredit`, lalu hapus `images.remotePatterns` di `next.config.ts`.

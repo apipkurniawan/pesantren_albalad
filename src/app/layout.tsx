@@ -5,8 +5,8 @@ import { fontVariables } from "@/lib/fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Pondok Pesantren Al-Balad",
-  description: "Pondok Pesantren Al-Balad: kitab kuning, tahfidz Al-Qur'an, dan pendidikan formal untuk santri putra dan putri.",
+  title: "Pondok Pesantren Nurul Iman Al Balad",
+  description: "Pondok Pesantren Nurul Iman Al Balad: kitab kuning, tahfidz Al-Qur'an, dan pendidikan formal untuk santri putra dan putri.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
