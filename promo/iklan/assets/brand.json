@@ -1,0 +1,144 @@
+{
+ "url": "http://localhost:3000",
+ "title": "Pondok Pesantren Nurul Iman Al Balad, Ciawigebang Kuningan",
+ "description": "Pondok Pesantren Nurul Iman Al Balad di Desa Cihaur, Ciawigebang, Kuningan, Jawa Barat. Kajian kitab kuning, tahfidz Al-Qur'an, serta MTs dan MA untuk santri putra dan putri.",
+ "themeColor": [
+  "#1E5B4F"
+ ],
+ "text_colors": [
+  [
+   "#16233b",
+   128
+  ],
+  [
+   "#f1e3a6",
+   87
+  ],
+  [
+   "#56637a",
+   55
+  ],
+  [
+   "#1e5b4f",
+   29
+  ],
+  [
+   "#fafbf8",
+   18
+  ],
+  [
+   "#a8322d",
+   17
+  ],
+  [
+   "#9aa3b3",
+   14
+  ],
+  [
+   "#f4f5f0",
+   10
+  ],
+  [
+   "#e7e9e1",
+   9
+  ],
+  [
+   "#8c2823",
+   2
+  ]
+ ],
+ "background_colors": [
+  [
+   "#16233b",
+   130
+  ],
+  [
+   "#fafbf8",
+   129
+  ],
+  [
+   "#f4f5f0",
+   73
+  ],
+  [
+   "#0d1626",
+   40
+  ],
+  [
+   "#f1e3a6",
+   20
+  ],
+  [
+   "#f8efc9",
+   20
+  ],
+  [
+   "#1e5b4f",
+   3
+  ],
+  [
+   "#8c2823",
+   0
+  ],
+  [
+   "#25d366",
+   0
+  ],
+  [
+   "#56637a",
+   0
+  ]
+ ],
+ "font_families": [
+  [
+   "Alegreya Sans",
+   159
+  ],
+  [
+   "Amiri",
+   143
+  ],
+  [
+   "Alegreya",
+   68
+  ]
+ ],
+ "font_weights": [
+  [
+   "Amiri 400",
+   143
+  ],
+  [
+   "Alegreya Sans 400",
+   93
+  ],
+  [
+   "Alegreya Sans 700",
+   59
+  ],
+  [
+   "Alegreya 700",
+   42
+  ],
+  [
+   "Alegreya 400",
+   17
+  ],
+  [
+   "Alegreya 500",
+   9
+  ],
+  [
+   "Alegreya Sans 500",
+   7
+  ]
+ ],
+ "css_vars": {},
+ "wordmark": {
+  "text": "نور الإيمان\nPondok Pesantren\nNurul Iman Al Balad",
+  "font": "\"Alegreya Sans\", \"Alegreya Sans Fallback\", system-ui, sans-serif",
+  "weight": "400",
+  "tracking": "normal",
+  "html": "<span lang=\"ar\" dir=\"rtl\" aria-hidden=\"true\" class=\"hidden font-arabic text-display-sm leading-none text-primary min-[400px]:block\">نور الإيمان</span><span class=\"grid leading-none\" aria-hidden=\"true\"><span class=\"text-caption text-ink-muted\">Pondok Pesantren</span><span class=\"mt-0.5 font-display text-body font-bold sm:text-lead\">Nurul Iman Al Balad</span></span>"
+ }
+}

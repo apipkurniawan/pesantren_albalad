@@ -1,0 +1,250 @@
+[
+ {
+  "beat": 0,
+  "t": 0.0017,
+  "label": "hook kata 1",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D5"
+  }
+ },
+ {
+  "beat": 0.5,
+  "t": 0.3142,
+  "label": "hook kata 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F5"
+  }
+ },
+ {
+  "beat": 1,
+  "t": 0.6267,
+  "label": "hook kata 3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 2,
+  "t": 1.2517,
+  "label": "stabilo HP",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 1800,
+   "to": 4000
+  }
+ },
+ {
+  "beat": 4,
+  "t": 2.5017,
+  "label": "hook 2",
+  "sfx": "click"
+ },
+ {
+  "beat": 5,
+  "t": 3.1267,
+  "label": "stabilo ketemu",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 1800,
+   "to": 4000
+  }
+ },
+ {
+  "beat": 8,
+  "t": 5.0017,
+  "label": "perangkat masuk",
+  "sfx": "impact"
+ },
+ {
+  "beat": 15,
+  "t": 9.3767,
+  "label": "visi",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 19,
+  "t": 11.8766,
+  "label": "program",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 2400,
+   "to": 600
+  }
+ },
+ {
+  "beat": 21.6,
+  "t": 13.5016,
+  "label": "tap kurikulum",
+  "sfx": "tick"
+ },
+ {
+  "beat": 22,
+  "t": 13.7516,
+  "label": "kurikulum terbuka",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 25,
+  "t": 15.6266,
+  "label": "jadwal",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 29,
+  "t": 18.1266,
+  "label": "galeri",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 2400,
+   "to": 600
+  }
+ },
+ {
+  "beat": 31.6,
+  "t": 19.7516,
+  "label": "tap foto",
+  "sfx": "tick"
+ },
+ {
+  "beat": 32,
+  "t": 20.0016,
+  "label": "lightbox",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 35,
+  "t": 21.8766,
+  "label": "kabar",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 39,
+  "t": 24.3766,
+  "label": "formulir",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 2400,
+   "to": 600
+  }
+ },
+ {
+  "beat": 41,
+  "t": 25.6266,
+  "label": "google sheets",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 43.5,
+  "t": 27.189,
+  "label": "kirim",
+  "sfx": "tick"
+ },
+ {
+  "beat": 43.8,
+  "t": 27.3765,
+  "label": "terkirim",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 45,
+  "t": 28.1265,
+  "label": "lokasi",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 46.5,
+  "t": 29.064,
+  "label": "tombol wa",
+  "sfx": "boing",
+  "opts": {
+   "pitch": "D5",
+   "to": "A5"
+  }
+ },
+ {
+  "beat": 49,
+  "t": 30.6265,
+  "label": "tiga hp",
+  "sfx": "thud"
+ },
+ {
+  "beat": 49.5,
+  "t": 30.939,
+  "label": "hp 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F5"
+  }
+ },
+ {
+  "beat": 50,
+  "t": 31.2515,
+  "label": "hp 3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 54,
+  "t": 33.7515,
+  "label": "seo",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 55,
+  "t": 34.3765,
+  "label": "kartu og",
+  "sfx": "click"
+ },
+ {
+  "beat": 58,
+  "t": 36.2515,
+  "label": "kartu penutup",
+  "sfx": "impact"
+ },
+ {
+  "beat": 59,
+  "t": 36.8765,
+  "label": "cta",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ }
+]

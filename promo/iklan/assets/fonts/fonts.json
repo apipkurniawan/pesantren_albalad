@@ -1,0 +1,686 @@
+[
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-500-italic-other-0.woff2",
+  "src": "http://localhost:3000/_next/static/media/06592530c495269a-s.34myzi1ac9x6a.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-500-italic-other-1.woff2",
+  "src": "http://localhost:3000/_next/static/media/6673bab9d97b7332-s.2juqw_wvct8_7.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-500-italic-other-2.woff2",
+  "src": "http://localhost:3000/_next/static/media/19853fe7b3e8e1b6-s.1mjx8cvuzd30j.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-500-italic-other-3.woff2",
+  "src": "http://localhost:3000/_next/static/media/6b033f9a2b56cb67-s.03ghfb26a3y8k.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-500-italic-other-4.woff2",
+  "src": "http://localhost:3000/_next/static/media/d612b5c5b28974c0-s.252tzak_ic3za.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-500-italic-other-5.woff2",
+  "src": "http://localhost:3000/_next/static/media/14de879be8bce672-s.1yqli-bry17yv.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "italic",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-500-italic-latin-6.woff2",
+  "src": "http://localhost:3000/_next/static/media/41eb584b593ad2cc-s.p.191g9mymgr8z-.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-700-italic-other-7.woff2",
+  "src": "http://localhost:3000/_next/static/media/06592530c495269a-s.34myzi1ac9x6a.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-700-italic-other-8.woff2",
+  "src": "http://localhost:3000/_next/static/media/6673bab9d97b7332-s.2juqw_wvct8_7.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-700-italic-other-9.woff2",
+  "src": "http://localhost:3000/_next/static/media/19853fe7b3e8e1b6-s.1mjx8cvuzd30j.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-700-italic-other-10.woff2",
+  "src": "http://localhost:3000/_next/static/media/6b033f9a2b56cb67-s.03ghfb26a3y8k.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-700-italic-other-11.woff2",
+  "src": "http://localhost:3000/_next/static/media/d612b5c5b28974c0-s.252tzak_ic3za.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-700-italic-other-12.woff2",
+  "src": "http://localhost:3000/_next/static/media/14de879be8bce672-s.1yqli-bry17yv.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "italic",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-700-italic-latin-13.woff2",
+  "src": "http://localhost:3000/_next/static/media/41eb584b593ad2cc-s.p.191g9mymgr8z-.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-500-normal-other-14.woff2",
+  "src": "http://localhost:3000/_next/static/media/3ff06707ac252438-s.2youytw3dj5_l.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-500-normal-other-15.woff2",
+  "src": "http://localhost:3000/_next/static/media/d17515f4e27c5101-s.23qsiw08dxktt.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-500-normal-other-16.woff2",
+  "src": "http://localhost:3000/_next/static/media/f0ea6ce5ba568e80-s.2ii7jod8uabxc.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-500-normal-other-17.woff2",
+  "src": "http://localhost:3000/_next/static/media/67108c049f05b96b-s.0vor7pr19yip-.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-500-normal-other-18.woff2",
+  "src": "http://localhost:3000/_next/static/media/fe7aaa06973a2b4a-s.3z3jcq3fkcjgc.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-500-normal-other-19.woff2",
+  "src": "http://localhost:3000/_next/static/media/50d10ec4de8c2af4-s.0l_m1iuqnxx83.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-500-normal-latin-20.woff2",
+  "src": "http://localhost:3000/_next/static/media/ba936c4a700e7af2-s.p.2sfv5_19cokjv.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-700-normal-other-21.woff2",
+  "src": "http://localhost:3000/_next/static/media/3ff06707ac252438-s.2youytw3dj5_l.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-700-normal-other-22.woff2",
+  "src": "http://localhost:3000/_next/static/media/d17515f4e27c5101-s.23qsiw08dxktt.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-700-normal-other-23.woff2",
+  "src": "http://localhost:3000/_next/static/media/f0ea6ce5ba568e80-s.2ii7jod8uabxc.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-700-normal-other-24.woff2",
+  "src": "http://localhost:3000/_next/static/media/67108c049f05b96b-s.0vor7pr19yip-.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-700-normal-other-25.woff2",
+  "src": "http://localhost:3000/_next/static/media/fe7aaa06973a2b4a-s.3z3jcq3fkcjgc.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-700-normal-other-26.woff2",
+  "src": "http://localhost:3000/_next/static/media/50d10ec4de8c2af4-s.0l_m1iuqnxx83.woff2"
+ },
+ {
+  "family": "Alegreya",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-700-normal-latin-27.woff2",
+  "src": "http://localhost:3000/_next/static/media/ba936c4a700e7af2-s.p.2sfv5_19cokjv.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-400-italic-other-28.woff2",
+  "src": "http://localhost:3000/_next/static/media/1c6fae818f3fc1fd-s.1o-3de9fa9gd0.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-400-italic-other-29.woff2",
+  "src": "http://localhost:3000/_next/static/media/9a0c5511ee2d1d5f-s.2kk27vx7wa0cw.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-400-italic-other-30.woff2",
+  "src": "http://localhost:3000/_next/static/media/7a7d761e656dd690-s.1jwsxwmuf1_nn.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-400-italic-other-31.woff2",
+  "src": "http://localhost:3000/_next/static/media/9d80c69987b8805f-s.1ezo2a3z1l2r0.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-400-italic-other-32.woff2",
+  "src": "http://localhost:3000/_next/static/media/01edee87d648eb39-s.09c5ua4k0-qmr.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-400-italic-other-33.woff2",
+  "src": "http://localhost:3000/_next/static/media/f14e6ca3b4b746a8-s.1t7qt-t3n_pdo.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-400-italic-latin-34.woff2",
+  "src": "http://localhost:3000/_next/static/media/b2fa64de5a7a2af1-s.p.1s5msa2ill5dw.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-500-italic-other-35.woff2",
+  "src": "http://localhost:3000/_next/static/media/6f30692d73e922ce-s.1l1fk9zundwy8.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-500-italic-other-36.woff2",
+  "src": "http://localhost:3000/_next/static/media/be293583f72291ca-s.04t59y19bu_p4.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-500-italic-other-37.woff2",
+  "src": "http://localhost:3000/_next/static/media/cc92012186292f11-s.3vxxur5zttzbu.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-500-italic-other-38.woff2",
+  "src": "http://localhost:3000/_next/static/media/5228908286208426-s.3l3bh03hjw3xb.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-500-italic-other-39.woff2",
+  "src": "http://localhost:3000/_next/static/media/56b06a7c4a21b823-s.28ihey4dimbpk.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-500-italic-other-40.woff2",
+  "src": "http://localhost:3000/_next/static/media/0483aae39a5c1b46-s.1_xya5d0-vwy5.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "italic",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-500-italic-latin-41.woff2",
+  "src": "http://localhost:3000/_next/static/media/e55f64f681d21abd-s.p.3m6_e5t3jlvji.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-700-italic-other-42.woff2",
+  "src": "http://localhost:3000/_next/static/media/d2896a5a68634c20-s.44jqthf5pfz-4.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-700-italic-other-43.woff2",
+  "src": "http://localhost:3000/_next/static/media/4718b2a24b5213b7-s.3litagmm9qqm2.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-700-italic-other-44.woff2",
+  "src": "http://localhost:3000/_next/static/media/5865b1931280925a-s.21vh0ppmw6372.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-700-italic-other-45.woff2",
+  "src": "http://localhost:3000/_next/static/media/7a54d84a7438a4c6-s.2nr9ljt-n61fz.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-700-italic-other-46.woff2",
+  "src": "http://localhost:3000/_next/static/media/eb151954984f58da-s.2k23s3hswy4o2.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-700-italic-other-47.woff2",
+  "src": "http://localhost:3000/_next/static/media/82a579cb0b36e866-s.2ix05oawffdqu.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "italic",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-700-italic-latin-48.woff2",
+  "src": "http://localhost:3000/_next/static/media/de65c436c1256c63-s.p.1osdmc10fykxu.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-400-normal-other-49.woff2",
+  "src": "http://localhost:3000/_next/static/media/b552bdca0e6c244e-s.19alqvvhfuuzb.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-400-normal-other-50.woff2",
+  "src": "http://localhost:3000/_next/static/media/3c94b7e0bf705aae-s.00bwz7hm3orf8.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-400-normal-other-51.woff2",
+  "src": "http://localhost:3000/_next/static/media/bac5900d1d597981-s.3554akaq1b448.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-400-normal-other-52.woff2",
+  "src": "http://localhost:3000/_next/static/media/97e877d6a1291df1-s.37c_y-9sgr8ye.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-400-normal-other-53.woff2",
+  "src": "http://localhost:3000/_next/static/media/b78b165f9468d04f-s.3q9-6ug02ckx6.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-400-normal-other-54.woff2",
+  "src": "http://localhost:3000/_next/static/media/91be9d61ac19b275-s.33i1d7jmgp4dn.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-400-normal-latin-55.woff2",
+  "src": "http://localhost:3000/_next/static/media/1010081728d60ee5-s.p.28t2_pc6lv_06.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-500-normal-other-56.woff2",
+  "src": "http://localhost:3000/_next/static/media/d52b6e958f9e8d94-s.15zkqhmr1x9qa.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-500-normal-other-57.woff2",
+  "src": "http://localhost:3000/_next/static/media/408e7161e6944754-s.23o598r86ijbx.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-500-normal-other-58.woff2",
+  "src": "http://localhost:3000/_next/static/media/1392773810020fb8-s.1w0uyzg9s968s.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-500-normal-other-59.woff2",
+  "src": "http://localhost:3000/_next/static/media/1b122ec851d79114-s.0yitwv_qr78cw.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-500-normal-other-60.woff2",
+  "src": "http://localhost:3000/_next/static/media/a7d832404870b260-s.0be97yghvks9j.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-500-normal-other-61.woff2",
+  "src": "http://localhost:3000/_next/static/media/1ad355a91aa752f5-s.34w_pkbsoy-xo.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-500-normal-latin-62.woff2",
+  "src": "http://localhost:3000/_next/static/media/8640038c7c62e406-s.p.392s89hh6cue7.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F",
+  "file": "alegreya-sans-700-normal-other-63.woff2",
+  "src": "http://localhost:3000/_next/static/media/807c0c2094042787-s.3aqo2qtaj2v3r.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+  "file": "alegreya-sans-700-normal-other-64.woff2",
+  "src": "http://localhost:3000/_next/static/media/20ecd6eac5732749-s.21qnfvpjb4sie.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+1F00-1FFF",
+  "file": "alegreya-sans-700-normal-other-65.woff2",
+  "src": "http://localhost:3000/_next/static/media/c5982a96ca1d9c10-s.0b28suo3a3dzh.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF",
+  "file": "alegreya-sans-700-normal-other-66.woff2",
+  "src": "http://localhost:3000/_next/static/media/5cfbc042bc21d366-s.2fl_gvysddb04.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+  "file": "alegreya-sans-700-normal-other-67.woff2",
+  "src": "http://localhost:3000/_next/static/media/e7e4d18ef7e42b86-s.083-xskh6cl-4.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "alegreya-sans-700-normal-other-68.woff2",
+  "src": "http://localhost:3000/_next/static/media/14d14b59bf0c753b-s.05dntviacox9e.woff2"
+ },
+ {
+  "family": "Alegreya Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "alegreya-sans-700-normal-latin-69.woff2",
+  "src": "http://localhost:3000/_next/static/media/41060888aee0e607-s.p.3czaq2i0a43e-.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+  "file": "amiri-400-normal-other-70.woff2",
+  "src": "http://localhost:3000/_next/static/media/bff24dc14ce4541e-s.p.1mou8v493x-u7.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "400",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "amiri-400-normal-other-71.woff2",
+  "src": "http://localhost:3000/_next/static/media/9a1ea0775bdd7e1b-s.2otm1xqa4lz8q.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "amiri-400-normal-latin-72.woff2",
+  "src": "http://localhost:3000/_next/static/media/e5e3622652600e97-s.3bws0utn4kpyc.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+  "file": "amiri-700-normal-other-73.woff2",
+  "src": "http://localhost:3000/_next/static/media/b4416af7d770c10a-s.p.1zf0xf1cyi65q.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "700",
+  "style": "normal",
+  "subset": "other",
+  "range": "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+  "file": "amiri-700-normal-other-74.woff2",
+  "src": "http://localhost:3000/_next/static/media/3abf2498f81abee7-s.17y8b371423uo.woff2"
+ },
+ {
+  "family": "Amiri",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "range": "U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "file": "amiri-700-normal-latin-75.woff2",
+  "src": "http://localhost:3000/_next/static/media/d3f51edb0ea1ba9a-s.1u_72eqgml40c.woff2"
+ }
+]

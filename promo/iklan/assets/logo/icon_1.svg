@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Kitab terbuka di atas hijau serambi, dengan pita penanda merah mangsi -->
+  <rect width="64" height="64" rx="14" fill="#1E5B4F"/>
+  <path d="M9 19.5c8-3.2 16.2-2.6 22 2.2V49c-5.8-4.4-14-5-22-2.2z" fill="#F1E3A6"/>
+  <path d="M55 19.5c-8-3.2-16.2-2.6-22 2.2V49c5.8-4.4 14-5 22-2.2z" fill="#F1E3A6"/>
+  <path d="M41.5 17.6h6v15.2l-3-2.6-3 2.6z" fill="#A8322D"/>
+</svg>
