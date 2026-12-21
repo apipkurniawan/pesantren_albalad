@@ -116,8 +116,10 @@
   --animate-gantung: gantung 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
   /* Garis ganda bingkai kitab "terbuka" dari satu garis menjadi dua */
   --animate-bingkai: bingkai 1100ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  /* Menu mobile turun */
-  --animate-turun: turun 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  /* Menu mobile: panel terbuka dari pojok tombol, butir menyusul satu per satu, tutup lebih cepat */
+  --animate-menu-buka: menu-buka 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-menu-tutup: menu-tutup 160ms cubic-bezier(0.4, 0, 1, 1) both;
+  --animate-menu-butir: menu-butir 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 
   @keyframes bingkai {
     from {
@@ -129,10 +131,24 @@
     }
   }
 
-  @keyframes turun {
+  @keyframes menu-buka {
     from {
       opacity: 0;
-      transform: translateY(-0.4rem);
+      transform: translateY(-0.5rem) scale(0.96);
+    }
+  }
+
+  @keyframes menu-tutup {
+    to {
+      opacity: 0;
+      transform: translateY(-0.375rem) scale(0.97);
+    }
+  }
+
+  @keyframes menu-butir {
+    from {
+      opacity: 0;
+      transform: translateY(-0.25rem);
     }
   }
 

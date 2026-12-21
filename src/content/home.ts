@@ -76,21 +76,24 @@ export const misi: Misi[] = [
 ];
 
 /*
- * Foto latar bagian profil (paling atas).
- * SEMENTARA: foto DUMMY dari Unsplash (Unsplash License) yang menampilkan
- * Pondok Pesantren Ummul Quro, Balikpapan, BUKAN Nurul Iman Al Balad.
- * Ganti dengan foto asli pesantren (lanskap, min. 2000 px lebar) sebelum situs tayang:
- * taruh di public/foto/profil.jpg, ubah `src`, `width`, `height`, `alt`, lalu hapus `kredit`.
+ * Latar bagian profil (paling atas): video berulang tanpa suara, dengan foto poster.
+ * SEMENTARA: video stok dari Pexels (Pexels License, bebas dipakai) yang menampilkan
+ * orang lain, BUKAN santri Nurul Iman Al Balad. Ganti dengan rekaman asli pesantren
+ * sebelum situs tayang: taruh video di public/video/, buat posternya (frame pertama),
+ * ubah `src`, `width`, `height`, `alt`, `video`, lalu hapus `kredit`.
+ * Pengunjung dengan "kurangi gerakan" atau mode hemat data hanya melihat poster.
  */
 export const fotoProfil: FotoHero = {
-  src: "https://images.unsplash.com/photo-1702927144331-6baa4087b81e?w=2400&q=80&fm=jpg",
-  width: 2400,
-  height: 1800,
-  alt: "Kompleks pesantren dengan masjid berkubah di tengah perkampungan saat matahari terbit",
-  fokus: "60% 45%",
+  src: "/video/hero-mengaji-poster.jpg",
+  width: 1280,
+  height: 720,
+  alt: "Seorang berpeci putih membaca mushaf Al-Qur'an di atas karpet masjid berwarna merah",
+  // Di HP (potongan tegak) geser ke kanan: tepi mushaf & karpet, bukan halaman penuh tulisan di balik teks.
+  fokus: "88% 50%",
+  video: { mp4: "/video/hero-mengaji.mp4", webm: "/video/hero-mengaji.webm" },
   kredit: {
-    teks: "Foto sementara: Ummul Quro, Balikpapan, oleh Muhammad Azzam (Unsplash)",
-    url: "https://unsplash.com/photos/an-aerial-view-of-a-large-white-building-P9tBEsmgyNs",
+    teks: "Video sementara: Ammad Rasool (Pexels)",
+    url: "https://www.pexels.com/video/a-man-reading-the-quran-in-a-mosque-20358431/",
   },
 };
 

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { HeroVideo, type VideoHero } from "./hero-video";
 
 /*
  * HeroFoto — section selebar layar dengan foto sebagai latar dan konten di atasnya.
@@ -19,6 +20,8 @@ export type FotoHero = {
   kredit?: { teks: string; url: string };
   /** object-position, mis. "50% 40%" */
   fokus?: string;
+  /** Bila diisi, video ini diputar di atas foto (foto menjadi poster & cadangan). */
+  video?: VideoHero;
 };
 
 export function HeroFoto({ foto, id, children, className }: { foto: FotoHero; id?: string; children: ReactNode; className?: string }) {
@@ -37,11 +40,14 @@ export function HeroFoto({ foto, id, children, className }: { foto: FotoHero; id
         style={{ objectPosition: foto.fokus ?? "50% 50%" }}
         className="-z-20 object-cover"
       />
+      {foto.video && <HeroVideo video={foto.video} fokus={foto.fokus} />}
       {/* Gradasi: gelap di kiri (teks), lebih terang di kanan (foto tetap terlihat) */}
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgb(13_22_38/0.92)_0%,rgb(13_22_38/0.8)_42%,rgb(13_22_38/0.35)_100%)] max-lg:bg-[linear-gradient(180deg,rgb(13_22_38/0.5)_0%,rgb(13_22_38/0.78)_38%,rgb(13_22_38/0.9)_100%)]"
       />
+      {/* Video lebih ramai daripada foto: redam sedikit agar teks & makna gandul tetap tenang dibaca */}
+      {foto.video && <div aria-hidden="true" className="absolute inset-0 -z-10 bg-tinta-950/35" />}
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-linear-to-t from-tinta-950/70 to-transparent" />
 
       <div className="w-full py-20 md:py-28">{children}</div>

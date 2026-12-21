@@ -72,42 +72,92 @@ export function NavLinks({ items }: { items: NavItem[] }) {
 }
 
 /**
- * Menu mobile: <details> agar tetap berfungsi tanpa JS,
- * ditutup otomatis setelah tautan dipilih supaya section tujuan terlihat.
+ * Menu mobile: <details> agar tetap berfungsi tanpa JS.
+ * Dengan JS: panel terbuka dengan animasi dari pojok tombol, butirnya menyusul satu per satu,
+ * dan saat ditutup (tombol, tautan, ketuk di luar, atau Esc) panel memudar dulu sebelum hilang.
  */
+const DURASI_TUTUP = 160;
+
 export function MobileMenu({ items, cta }: { items: NavItem[]; cta?: NavItem }) {
   const ref = useRef<HTMLDetailsElement>(null);
-  const close = () => ref.current?.removeAttribute("open");
+  const timer = useRef<number | undefined>(undefined);
+
+  const close = () => {
+    const d = ref.current;
+    if (!d?.open || d.hasAttribute("data-tutup")) return;
+    const cepat = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    d.setAttribute("data-tutup", "");
+    timer.current = window.setTimeout(() => {
+      d.removeAttribute("open");
+      d.removeAttribute("data-tutup");
+    }, cepat ? 0 : DURASI_TUTUP);
+  };
+
+  useEffect(() => {
+    const onPointer = (e: PointerEvent) => {
+      if (ref.current?.open && !ref.current.contains(e.target as Node)) close();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && ref.current?.open) {
+        close();
+        ref.current.querySelector("summary")?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+      window.clearTimeout(timer.current);
+    };
+  }, []);
+
+  // Menutup lewat tombol juga memakai animasi: cegah <details> menutup seketika.
+  const onSummary = (e: React.MouseEvent) => {
+    if (ref.current?.open) {
+      e.preventDefault();
+      close();
+    }
+  };
+
+  const semua = cta ? [...items, cta] : items;
 
   return (
     <details ref={ref} className="group relative lg:hidden">
-      <summary className="cursor-pointer list-none rounded-control border border-tinta-300 px-3 py-2 text-small font-bold transition-colors group-open:bg-tinta-900 group-open:text-kapur-50 [&::-webkit-details-marker]:hidden">
+      <summary
+        onClick={onSummary}
+        className="cursor-pointer list-none rounded-control border border-tinta-300 px-3 py-2 text-small font-bold transition-colors duration-200 group-open:bg-tinta-900 group-open:text-kapur-50 group-data-tutup:bg-transparent group-data-tutup:text-ink [&::-webkit-details-marker]:hidden"
+      >
         <span className="group-open:hidden">Menu</span>
-        <span className="hidden group-open:inline">Tutup</span>
+        <span className="hidden group-open:inline group-data-tutup:hidden">Tutup</span>
+        <span className="hidden group-data-tutup:inline">Menu</span>
       </summary>
       <nav
         aria-label="Navigasi utama"
-        className="absolute right-0 z-20 mt-2 w-56 origin-top-right animate-turun rounded-control border border-line bg-surface-raised p-2 shadow-[0_8px_24px_-12px_rgb(22_35_59/0.35)]"
+        className="absolute right-0 z-20 mt-2 w-56 origin-top-right animate-menu-buka rounded-control border border-line bg-surface-raised p-2 shadow-[0_8px_24px_-12px_rgb(22_35_59/0.35)] group-data-tutup:animate-menu-tutup"
       >
         <ul className="grid text-body">
-          {items.map((i) => (
-            <li key={i.href}>
-              <Link href={i.href} onClick={close} className="block rounded-tag px-3 py-2 hover:bg-kapur-200">
-                {i.label}
-              </Link>
-            </li>
-          ))}
-          {cta && (
-            <li className="sm:hidden">
-              <Link
-                href={cta.href}
-                onClick={close}
-                className="block rounded-tag px-3 py-2 font-bold text-primary hover:bg-kapur-200"
+          {semua.map((i, n) => {
+            const isCta = cta !== undefined && n === items.length;
+            return (
+              <li
+                key={i.href + (isCta ? "-cta" : "")}
+                className={cn("animate-menu-butir", isCta && "sm:hidden")}
+                style={{ animationDelay: `${60 + n * 30}ms` }}
               >
-                {cta.label}
-              </Link>
-            </li>
-          )}
+                <Link
+                  href={i.href}
+                  onClick={close}
+                  className={cn(
+                    "block rounded-tag px-3 py-2 transition-colors duration-150 hover:bg-kapur-200",
+                    isCta && "font-bold text-primary",
+                  )}
+                >
+                  {i.label}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </nav>
     </details>

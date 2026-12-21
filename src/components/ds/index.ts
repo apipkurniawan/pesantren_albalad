@@ -13,4 +13,5 @@ export * from "./latar-arab";
 export * from "./banner";
 export * from "./visi-misi";
 export * from "./hero-foto";
+export * from "./hero-video";
 export * from "./program-kurikulum";
