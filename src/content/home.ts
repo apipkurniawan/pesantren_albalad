@@ -45,34 +45,29 @@ export const banner: {
  * Ganti dengan visi & misi resmi dari pengasuh/yayasan sebelum situs tayang.
  */
 export const visi =
-  "Melahirkan santri yang alim, beramal, dan berakhlakul karimah, berpegang pada tradisi ulama salaf, serta siap berkhidmah kepada umat.";
+  "Terwujudnya Generasi Qur'ani yang Beriman, Berilmu, dan Beramal Sholeh untuk Menjadi Cahaya Bagi Negeri";
 
 export const misi: Misi[] = [
   {
+    ar: "الإيمان",
+    judul: "Misi Iman - Menjaga Cahaya Hati",
+    isi: "Menumbuhkan keimanan dan ketakwaan melalui pembiasaan ibadah, tahsin, tahfidz Al-Qur'an, dan pembinaan akhlak mulia dalam kehidupan sehari-hari.",
+  },
+  {
     ar: "العلم",
-    judul: "Menjaga tradisi keilmuan pesantren",
-    isi: "Menyelenggarakan pengajian kitab kuning dengan metode bandongan dan sorogan di bawah bimbingan para ustadz.",
+    judul: "Misi Ilmu - Menyalakan Cahaya Akal",
+    isi: "Menyelenggarakan pembelajaran yang aktif, kreatif, dan menyenangkan, yang memadukan ilmu umum dan ilmu agama, sehingga siswa cerdas secara intelektual, emosional, dan spiritual.",
   },
   {
-    ar: "القرآن",
-    judul: "Mencintai dan menghafal Al-Qur'an",
-    isi: "Membimbing santri membaca dengan tajwid yang benar, menghafal, dan memahami kandungan Al-Qur'an.",
+    ar: "العمل",
+    judul: "Misi Amal - Menebarkan Cahaya Kebaikan",
+    isi: "Membentuk siswa yang peduli, mandiri, dan bertanggung jawab, yang mampu mengamalkan ilmunya melalui karya, kepemimpinan, dan pelayanan kepada masyarakat.",
   },
   {
-    ar: "الأدب",
-    judul: "Menanamkan adab dan akhlak",
-    isi: "Membiasakan disiplin, kesederhanaan, dan kemandirian melalui kehidupan berasrama sehari-hari.",
-  },
-  {
-    ar: "المدرسة",
-    judul: "Memadukan pesantren dan madrasah",
-    isi: "Menyelenggarakan pendidikan formal MTs dan MA agar santri berijazah resmi dan siap melanjutkan studi.",
-  },
-  {
-    ar: "الخدمة",
-    judul: "Menyiapkan santri berkhidmah",
-    isi: "Melatih santri berdakwah, memimpin, dan bermanfaat bagi masyarakat di lingkungannya.",
-  },
+    ar: "البيئة",
+    judul: "Misi Lingkungan - Menjadi Sekolah Cahaya",
+    isi: "Menciptakan lingkungan sekolah yang aman, bersih, islami, dan penuh kasih sayang, dimana guru menjadi teladan dan orang tua menjadi mitra utama pendidikan.",
+  }
 ];
 
 /*

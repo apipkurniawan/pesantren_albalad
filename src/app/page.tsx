@@ -67,7 +67,7 @@ export default function HomePage() {
             <div className="max-w-prose">
               <Heading reveal stabilo>Visi dan misi</Heading>
               <Text reveal={2} className="mt-3">
-                Arah yang dijaga pesantren dalam mendidik setiap santri.
+                Beriman, Berilmu, Beramal - Cahaya Bagi Negeri
               </Text>
             </div>
             <VisiMisi visi={visi} misi={misi} className="mt-12" />
