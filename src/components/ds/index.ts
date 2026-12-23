@@ -16,3 +16,4 @@ export * from "./hero-foto";
 export * from "./hero-video";
 export * from "./program-kurikulum";
 export * from "./target-lulusan";
+export * from "./ikon-target";

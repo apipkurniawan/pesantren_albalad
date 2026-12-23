@@ -273,6 +273,19 @@
     clip-path: inset(-0.3em 100% -0.4em -0.3em);
   }
 
+  /* ikon-gambar: garis ikon digambar satu per satu setelah induknya muncul */
+  html[data-motion] [data-reveal] .ikon-gambar path {
+    stroke-dasharray: 1;
+    transition: stroke-dashoffset 1400ms var(--ease-tinta) calc(var(--i, 0) * var(--stagger) + 200ms);
+  }
+  html[data-motion] [data-reveal] .ikon-gambar path:nth-child(n + 3) {
+    transition-delay: calc(var(--i, 0) * var(--stagger) + 700ms);
+  }
+  html[data-motion] [data-reveal]:not([data-inview]) .ikon-gambar path {
+    stroke-dashoffset: 1;
+    stroke-opacity: 0;
+  }
+
   /* garis: garis horizontal ditarik dari kiri */
   html[data-motion] [data-reveal="garis"] {
     transform-origin: left center;

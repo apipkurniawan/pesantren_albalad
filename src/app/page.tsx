@@ -89,7 +89,7 @@ export default function HomePage() {
               <LatarArab fade="tengah" seed={5} />
               <Heading reveal stabilo>Target lulusan</Heading>
               <Text reveal={2} className="mt-3 max-w-prose text-tinta-700">
-                Setelah tiga tahun di SMP IT Nurul Iman Al Balad, lulusan diharapkan mencapai hal-hal berikut.
+                Yang diharapkan dari setiap lulusan SMP IT Nurul Iman Al Balad.
               </Text>
               <TargetLulusan {...targetLulusan} className="mt-10" />
             </HalamanKitab>

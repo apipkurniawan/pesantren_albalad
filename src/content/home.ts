@@ -72,12 +72,12 @@ export const misi: Misi[] = [
 
 /* Target lulusan SMP IT, dari pihak sekolah. */
 export const targetLulusan: TargetLulusanData = {
-  utama: { besar: "3 juz", isi: "Hafal Al-Qur'an minimal 3 juz dengan bacaan yang benar." },
+  utama: { ikon: "quran", besar: "3 juz", isi: "Hafalan Al-Qur'an minimal, dengan bacaan yang benar" },
   lain: [
-    { judul: "Berbahasa Arab dan Inggris", isi: "Mampu memakai kedua bahasa untuk komunikasi dasar." },
-    { judul: "Shalat tertib, berakhlak mulia", isi: "Menjaga shalat 5 waktu dan berakhlak mulia kepada orang tua dan guru." },
-    { judul: "Lulus ke SMA/MA favorit", isi: "Melanjutkan sekolah dengan nilai akademik yang unggul." },
-    { judul: "Punya satu keterampilan hidup", isi: "Kepemimpinan, kewirausahaan, atau teknologi." },
+    { ikon: "bahasa", judul: "Bahasa Arab dan Inggris", isi: "Untuk komunikasi dasar" },
+    { ikon: "shalat", judul: "Shalat 5 waktu tertib", isi: "Berakhlak mulia kepada orang tua dan guru" },
+    { ikon: "lulus", judul: "Lulus ke SMA/MA favorit", isi: "Dengan nilai akademik unggul" },
+    { ikon: "keterampilan", judul: "Satu keterampilan hidup", isi: "Kepemimpinan, kewirausahaan, atau teknologi" },
   ],
 };
 
