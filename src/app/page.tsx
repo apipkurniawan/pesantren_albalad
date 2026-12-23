@@ -102,9 +102,9 @@ export default function HomePage() {
         <Section id="galeri">
           <Container>
             <div className="max-w-prose">
-              <Heading reveal stabilo>Foto kegiatan santri</Heading>
+              <Heading reveal stabilo>Foto kegiatan pesantren</Heading>
               <Text muted reveal={2} className="mt-3">
-                Suasana belajar, beribadah, dan hidup bersama di pondok. Pilih foto untuk melihatnya lebih besar.
+                {/* Suasana belajar, beribadah, dan hidup bersama di pondok. Pilih foto untuk melihatnya lebih besar. */}
               </Text>
             </div>
             <GaleriKegiatan items={fotoKegiatan} className="mt-12" />

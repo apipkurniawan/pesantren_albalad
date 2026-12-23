@@ -207,11 +207,7 @@ export function GaleriKegiatan({ items, className }: { items: FotoKegiatan[]; cl
           );
         })}
       </ul>
-      {items.some((f) => f.kredit) && (
-        <p className="mt-4 text-caption text-ink-muted">
-          Foto sementara dari Unsplash. Nama fotografer tercantum saat foto dibuka.
-        </p>
-      )}
+      
 
       <dialog
         ref={dialogRef}

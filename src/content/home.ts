@@ -71,25 +71,18 @@ export const misi: Misi[] = [
 ];
 
 /*
- * Latar bagian profil (paling atas): video berulang tanpa suara, dengan foto poster.
- * SEMENTARA: video stok dari Pexels (Pexels License, bebas dipakai) yang menampilkan
- * orang lain, BUKAN santri Nurul Iman Al Balad. Ganti dengan rekaman asli pesantren
- * sebelum situs tayang: taruh video di public/video/, buat posternya (frame pertama),
- * ubah `src`, `width`, `height`, `alt`, `video`, lalu hapus `kredit`.
+ * Latar bagian profil (paling atas): rekaman drone area pesantren, berulang tanpa suara,
+ * dengan frame pertamanya sebagai poster. Untuk mengganti: taruh video di public/video/,
+ * buat posternya (frame pertama), lalu ubah `src`, `width`, `height`, `alt`, dan `video`.
  * Pengunjung dengan "kurangi gerakan" atau mode hemat data hanya melihat poster.
  */
 export const fotoProfil: FotoHero = {
-  src: "/video/hero-mengaji-poster.jpg",
-  width: 1280,
-  height: 720,
-  alt: "Seorang berpeci putih membaca mushaf Al-Qur'an di atas karpet masjid berwarna merah",
-  // Di HP (potongan tegak) geser ke kanan: tepi mushaf & karpet, bukan halaman penuh tulisan di balik teks.
-  fokus: "88% 50%",
-  video: { mp4: "/video/hero-mengaji.mp4", webm: "/video/hero-mengaji.webm" },
-  kredit: {
-    teks: "Video sementara: Ammad Rasool (Pexels)",
-    url: "https://www.pexels.com/video/a-man-reading-the-quran-in-a-mosque-20358431/",
-  },
+  src: "/video/hero-pesantren-poster.jpg",
+  width: 848,
+  height: 478,
+  alt: "Pemandangan dari udara: gedung dua lantai yang sedang dibangun di antara sawah dan rumah warga",
+  fokus: "38% 50%",
+  video: { mp4: "/video/hero-pesantren.mp4" },
 };
 
 /*
@@ -277,6 +270,21 @@ export const kabar: Kabar[] = [
     },
     video: { label: "Tonton siaran ulang di YouTube" },
   },
+  {
+    tanggal: "9 Maret 2024",
+    tanggalISO: "2024-03-09",
+    judul: "Botram santri Nurul Iman menyambut Ramadhan",
+    ringkasan: "Santri berkumpul dan botram, makan bersama khas Sunda, menjelang bulan Ramadhan 1445 H.",
+    href: "https://www.youtube.com/watch?v=KwPwvN1ZAbo",
+    gambar: {
+      // Thumbnail YouTube-nya tegak dengan bidang hitam; ini versi 16:9 dari gambar yang sama.
+      src: "/foto/kabar-botram-ramadhan.jpg",
+      width: 1280,
+      height: 720,
+      alt: "Santri putra dan putri duduk di lantai menyimak ustadz yang berbicara dengan mikrofon",
+    },
+    video: { label: "Tonton videonya di YouTube" },
+  },
 ];
 
 /*
@@ -294,15 +302,14 @@ export const kabar: Kabar[] = [
  */
 export const fotoKegiatan: FotoKegiatan[] = [
   {
-    src: "https://images.unsplash.com/photo-1649822574475-b4a49f3d8496?w=2000&q=80&fm=jpg",
-    width: 2000,
-    height: 1335,
-    alt: "Santri berpeci putih duduk bersaf di atas karpet merah, masing-masing membaca kitab di aula terbuka",
-    judul: "Ngaji bandongan",
-    keterangan: "Ba'da Maghrib, santri menyimak dan memaknai kitab yang dibacakan ustadz.",
-    kredit: { nama: "Muhammad Azzam", url: "https://unsplash.com/photos/a-group-of-men-sitting-on-top-of-a-red-rug-xLoEfZxoGh4" },
+    src: "/foto/penyerahan-bingkisan.jpg",
+    width: 1600,
+    height: 1062,
+    alt: "Tiga anak memegang bingkisan buah dan tas hadiah, didampingi tiga orang dewasa di depan spanduk acara",
+    judul: "Penyerahan bingkisan",
+    keterangan: "Anak-anak menerima bingkisan dalam acara santunan Nurul Iman.",
     ukuran: "besar",
-    fokus: "center 40%",
+    fokus: "44% center",
   },
   {
     src: "https://images.unsplash.com/photo-1621841730147-3cb4dbe0c5c6?w=2000&q=80&fm=jpg",
@@ -316,13 +323,13 @@ export const fotoKegiatan: FotoKegiatan[] = [
     fokus: "center 35%",
   },
   {
-    src: "https://images.unsplash.com/photo-1652751206921-b1e98dcac14d?w=2000&q=80&fm=jpg",
-    width: 2000,
-    height: 1502,
-    alt: "Jari santri menunjuk baris ayat pada mushaf Al-Qur'an yang terbuka",
+    src: "/foto/setoran-hafalan.jpg",
+    width: 1600,
+    height: 1066,
+    alt: "Dua santriwati berkerudung ungu muda memegang mikrofon di panggung acara",
     judul: "Setoran hafalan",
-    keterangan: "Setiap pagi selepas Subuh, satu per satu santri menyetorkan hafalannya.",
-    kredit: { nama: "Masjid MABA", url: "https://unsplash.com/photos/a-person-sitting-down-reading-a-book-rLOvfbd9r7U" },
+    keterangan: "Santriwati memperdengarkan hafalannya di hadapan hadirin.",
+    fokus: "57% center",
   },
   {
     src: "https://images.unsplash.com/photo-1719804320357-ef9d9cfb2108?w=2000&q=80&fm=jpg",
@@ -344,14 +351,13 @@ export const fotoKegiatan: FotoKegiatan[] = [
     kredit: { nama: "abu mikayla", url: "https://unsplash.com/photos/a-group-of-people-sitting-on-the-floor-of-a-mosque-oD4BvNSaU0k" },
   },
   {
-    src: "https://images.unsplash.com/photo-1619238538198-0a71b158ea7c?w=2000&q=80&fm=jpg",
-    width: 2000,
-    height: 1333,
-    alt: "Santri berpeci putih menengadahkan tangan berdoa bersama kiai",
-    judul: "Doa khataman",
-    keterangan: "Syukuran santri yang menyelesaikan hafalan dan kitab, ditutup doa bersama.",
-    kredit: { nama: "Mufid Majnun", url: "https://unsplash.com/photos/group-of-people-wearing-white-thobe-LMhV-y4R5ng" },
-    fokus: "center 30%",
+    src: "/foto/maulid-nabi.jpg",
+    width: 1066,
+    height: 1600,
+    alt: "Seorang pria berpeci dan berbaju koko biru berbicara dengan mikrofon di panggung Maulid Nabi",
+    judul: "Maulid Nabi",
+    keterangan: "Peringatan Maulid Nabi Muhammad SAW yang dirangkai dengan santunan anak yatim.",
+    fokus: "center 63%",
   },
   {
     src: "https://images.unsplash.com/photo-1719804320342-b7ebb6bc0ecb?w=2000&q=80&fm=jpg",
@@ -365,15 +371,14 @@ export const fotoKegiatan: FotoKegiatan[] = [
     fokus: "center 30%",
   },
   {
-    src: "https://images.unsplash.com/photo-1738835934988-ed0d238e8299?w=2000&q=80&fm=jpg",
-    width: 2000,
-    height: 1123,
-    alt: "Pelatih dan santri berseragam putih berlatih jurus pencak silat di halaman",
-    judul: "Pencak silat",
-    keterangan: "Latihan bela diri di halaman pondok pada sore hari.",
-    kredit: { nama: "Syaiful Lil M", url: "https://unsplash.com/photos/a-group-of-men-practicing-karate-in-front-of-a-building-_Y6DIBvwyoI" },
+    src: "/foto/santunan-anak-yatim.jpg",
+    width: 1600,
+    height: 1062,
+    alt: "Pengasuh, para guru, dan anak-anak berfoto bersama di dalam Musholla Nurul Iman",
+    judul: "Santunan anak yatim",
+    keterangan: "Pengasuh, guru, dan anak-anak berfoto bersama dalam acara santunan di Musholla Nurul Iman.",
     ukuran: "lebar",
-    fokus: "center 40%",
+    fokus: "center 75%",
   },
 ];
 
