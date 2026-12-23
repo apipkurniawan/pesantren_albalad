@@ -122,7 +122,7 @@ export default function DesignSystemPage() {
             <Blok judul="Tag" catatan="Sentence case, tidak pernah huruf kapital semua.">
               <div className="flex flex-wrap gap-2">
                 <Tag>Putra</Tag>
-                <Tag tone="serambi">MTs</Tag>
+                <Tag tone="serambi">SMP IT</Tag>
                 <Tag tone="kertas">Pendaftaran dibuka</Tag>
               </div>
             </Blok>
@@ -143,7 +143,7 @@ export default function DesignSystemPage() {
                   hasyiyah={
                     <>
                       <Catatan judul="Pendaftaran">Dibuka sampai 30 April 2027.</Catatan>
-                      <Catatan judul="Jenjang">MTs dan MA.</Catatan>
+                      <Catatan judul="Jenjang">SMP IT.</Catatan>
                     </>
                   }
                 >

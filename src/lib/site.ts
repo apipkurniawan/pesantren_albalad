@@ -19,7 +19,7 @@ export const situs = {
   namaPendek: "Nurul Iman Al Balad",
   judul: "Pondok Pesantren Nurul Iman Al Balad, Ciawigebang Kuningan",
   deskripsi:
-    "Pondok Pesantren Nurul Iman Al Balad di Desa Cihaur, Ciawigebang, Kuningan, Jawa Barat. Kajian kitab kuning, tahfidz Al-Qur'an, serta MTs dan MA untuk santri putra dan putri.",
+    "Pondok Pesantren Nurul Iman Al Balad di Desa Cihaur, Ciawigebang, Kuningan, Jawa Barat. Kajian kitab kuning, tahfidz Al-Qur'an, serta sekolah formal SMP IT untuk santri putra dan putri.",
   kataKunci: [
     "pondok pesantren",
     "pesantren Kuningan",
@@ -29,8 +29,8 @@ export const situs = {
     "pesantren salaf",
     "kitab kuning",
     "tahfidz Al-Qur'an",
-    "MTs",
-    "MA",
+    "SMP IT Al Balad",
+    "SMP IT Kuningan",
     "pendaftaran santri baru",
   ],
 } as const;

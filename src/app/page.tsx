@@ -37,7 +37,7 @@ export default function HomePage() {
               hasyiyah={
                 <>
                   <Catatan judul="Pendaftaran" urutan={4}>Santri baru 2027/2028 dibuka sampai 30 April 2027.</Catatan>
-                  <Catatan judul="Jenjang" urutan={5}>MTs dan MA, putra dan putri dengan asrama terpisah.</Catatan>
+                  <Catatan judul="Jenjang" urutan={5}>SMP IT, putra dan putri dengan asrama terpisah.</Catatan>
                   <Catatan judul="Kunjungan" urutan={6}>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</Catatan>
                 </>
               }
@@ -46,7 +46,7 @@ export default function HomePage() {
                 Tempat santri mengaji, menghafal, dan belajar hidup bersama
               </Heading>
               <Text variant="lead" reveal={2} className="mt-5 max-w-[46ch] text-kapur-200">
-                Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur&apos;an,
+                Pondok Pesantren Nurul Iman Al Balad membimbing santri usia SMP dalam kitab kuning, tahfidz Al-Qur&apos;an,
                 dan pendidikan formal.
               </Text>
               <MaknaGandul {...kutipanHero} animate className="mt-10" />
@@ -79,7 +79,7 @@ export default function HomePage() {
             <div className="max-w-prose">
               <Heading reveal stabilo>Yang dipelajari santri</Heading>
               <Text muted reveal={2} className="mt-3">
-                Kitab kuning menjadi inti pendidikan, didampingi hafalan Al-Qur&apos;an dan madrasah formal.
+                Kitab kuning menjadi inti pendidikan, didampingi hafalan Al-Qur&apos;an dan sekolah formal SMP IT.
               </Text>
             </div>
             <ProgramList items={program} className="mt-12" />

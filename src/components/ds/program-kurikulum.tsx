@@ -17,7 +17,7 @@ export type ButirKurikulum = {
 };
 
 export type KelompokKurikulum = {
-  /** Mis. "Fiqih", "Kelas 7–9 (MTs)", "Tahap 1". */
+  /** Mis. "Fiqih", "Kelas 7–9", "Tahap 1". */
   judul: string;
   butir: ButirKurikulum[];
 };

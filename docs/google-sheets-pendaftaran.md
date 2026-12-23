@@ -12,7 +12,7 @@ Pengunjung → formulir → Server Action (src/app/actions/pendaftaran.ts)
 ```
 
 Kolom yang tercatat: Waktu daftar, Nama wali, WhatsApp (format 62…), Nama calon
-santri, Jenjang (MTs/MA), Santri (Putra/Putri), Status (otomatis "Baru").
+santri, Jenjang (selalu "SMP IT"), Santri (Putra/Putri), Status (otomatis "Baru").
 
 ## 1. Buat spreadsheet
 

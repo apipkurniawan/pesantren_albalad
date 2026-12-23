@@ -100,8 +100,8 @@
     outline-offset: -1.7mm; pointer-events: none;
   }
   .sampul .isi { position: relative; height: 100%; width: 100%; display: flex; flex-direction: column; align-items: center; padding: 11mm 6mm 8mm; }
-  .sampul .ikon { width: 17mm; height: 17mm; }
-  .sampul .pp { font-family: var(--display); font-size: 12pt; color: var(--tinta-700); margin-top: 12mm; }
+  .sampul .ikon { width: auto; height: 27mm; }
+  .sampul .pp { font-family: var(--display); font-size: 12pt; color: var(--tinta-700); margin-top: 6mm; }
   .sampul .nama-ar { margin-top: 3mm; }
   .sampul .nama-ar .gandul { justify-content: center; gap: 1mm 6mm; }
   .sampul .nama-ar .ar { font-size: 40pt; color: var(--serambi); line-height: 1.25; }
@@ -145,7 +145,7 @@
     background: var(--serambi); color: var(--kapur-50); font-family: var(--display); font-weight: 700; font-size: 10pt;
   }
   .langkah b { font-family: var(--display); font-size: 11pt; display: block; }
-  .jenjang { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin-bottom: 6mm; }
+  .jenjang { display: grid; gap: 2mm; margin-bottom: 6mm; }
   .jenjang div { background: var(--kapur-50); border-radius: 1.2mm; padding: 2.2mm 3mm; }
   .jenjang b { font-family: var(--display); font-size: 14pt; display: block; color: var(--serambi-700); }
   .jenjang span { font-size: 8.6pt; color: var(--tinta-500); }
@@ -195,7 +195,7 @@
     <ol class="jadwal">
       <li><time>03.30</time><div><b>Qiyamul lail</b><span>Shalat malam dan munajat</span></div></li>
       <li><time>04.30</time><div><b>Shalat Subuh berjamaah</b><span>Dilanjutkan setoran hafalan</span></div></li>
-      <li><time>07.00</time><div><b>Madrasah formal</b><span>Kelas MTs dan MA</span></div></li>
+      <li><time>07.00</time><div><b>Sekolah formal</b><span>Kelas 7–9 SMP IT</span></div></li>
       <li><time>13.30</time><div><b>Istirahat siang</b></div></li>
       <li><time>15.30</time><div><b>Ngaji sorogan</b><span>Membaca kitab satu per satu di hadapan ustadz</span></div></li>
       <li><time>18.15</time><div><b>Maghrib dan ngaji bandongan</b></div></li>
@@ -234,12 +234,7 @@
     {{LATAR}}
     <div class="bingkai"></div>
     <div class="isi">
-      <svg class="ikon" viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="14" fill="#1E5B4F"/>
-        <path d="M9 19.5c8-3.2 16.2-2.6 22 2.2V49c-5.8-4.4-14-5-22-2.2z" fill="#F1E3A6"/>
-        <path d="M55 19.5c-8-3.2-16.2-2.6-22 2.2V49c5.8-4.4 14-5 22-2.2z" fill="#F1E3A6"/>
-        <path d="M41.5 17.6h6v15.2l-3-2.6-3 2.6z" fill="#A8322D"/>
-      </svg>
+      <img class="ikon" src="{{LOGO}}" alt="">
       <div class="pp">Pondok Pesantren</div>
       <div class="nama-ar">
         <div class="gandul" lang="ar">
@@ -265,7 +260,7 @@
   <div class="panel tentang">
     <h2>Tempat santri mengaji, menghafal, dan belajar hidup bersama</h2>
     <div class="garis"></div>
-    <p style="margin-bottom:6mm">Pondok Pesantren Nurul Iman Al Balad membimbing santri usia MTs dan MA dalam kitab kuning, tahfidz Al-Qur’an, dan pendidikan formal.</p>
+    <p style="margin-bottom:6mm">Pondok Pesantren Nurul Iman Al Balad membimbing santri usia SMP dalam kitab kuning, tahfidz Al-Qur’an, dan pendidikan formal.</p>
     <figure class="kutipan">
       <div class="gandul" lang="ar">
         <span class="kata"><span class="ar">طَلَبُ</span><span class="mk" lang="id">mencari</span></span>
@@ -278,7 +273,7 @@
       <figcaption>“Menuntut ilmu itu wajib bagi setiap muslim.” <span class="redup">HR. Ibnu Majah</span></figcaption>
     </figure>
     <ul class="catatan">
-      <li><b>Jenjang</b><span>MTs dan MA, putra dan putri dengan asrama terpisah.</span></li>
+      <li><b>Jenjang</b><span>SMP IT, putra dan putri dengan asrama terpisah.</span></li>
       <li><b>Kunjungan</b><span>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</span></li>
       <li><b>Cara mengaji</b><span>Bandongan dan sorogan, langsung di hadapan ustadz.</span></li>
     </ul>
@@ -291,7 +286,7 @@
       <li><span class="ar arab">الكتب التراثية</span><h3>Kajian kitab kuning</h3><p>Fiqih, nahwu, sharaf, dan akhlak dengan metode bandongan dan sorogan.</p></li>
       <li><span class="ar arab">تحفيظ القرآن</span><h3>Tahfidz Al-Qur’an</h3><p>Setoran hafalan harian dengan target sesuai kemampuan santri, disertai murajaah bersama.</p></li>
       <li><span class="ar arab">اللغة العربية</span><h3>Bahasa Arab</h3><p>Percakapan, membaca, dan menulis Arab sebagai bekal memahami kitab tanpa harakat.</p></li>
-      <li><span class="ar arab">المدرسة</span><h3>Madrasah formal</h3><p>MTs dan MA berkurikulum nasional, ijazah resmi, dan bimbingan masuk perguruan tinggi.</p></li>
+      <li><span class="ar arab">المدرسة</span><h3>Sekolah formal SMP IT</h3><p>Kelas 7–9 dengan kurikulum nasional, ijazah SMP, dan penguatan keislaman.</p></li>
     </ul>
   </div>
 
@@ -305,8 +300,7 @@
       <li><div><b>Ikuti tes masuk</b>Datang ke pesantren sesuai jadwal bersama calon santri.</div></li>
     </ol>
     <div class="jenjang">
-      <div><b>MTs</b><span>Setara SMP, kelas 7–9</span></div>
-      <div><b>MA</b><span>Setara SMA, kelas 10–12</span></div>
+      <div><b>SMP IT</b><span>Sekolah menengah pertama Islam terpadu, kelas 7–9</span></div>
     </div>
     <div class="daftar-qr">
       <div class="qr">{{QR_DAFTAR}}</div>

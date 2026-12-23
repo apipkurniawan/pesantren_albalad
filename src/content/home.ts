@@ -37,7 +37,7 @@ export const banner: {
     { ar: "نُوْرُ", makna: "cahaya" },
     { ar: "الْإِيْمَانِ", makna: "iman" },
   ],
-  deskripsi: "Mengaji kitab kuning, menghafal Al-Qur'an, dan bersekolah formal MTs dan MA dalam satu lingkungan pesantren.",
+  deskripsi: "Mengaji kitab kuning, menghafal Al-Qur'an, dan bersekolah formal di SMP IT dalam satu lingkungan pesantren.",
 };
 
 /*
@@ -106,7 +106,7 @@ export const program: Program[] = [
       "Santri mengaji fiqih, nahwu, sharaf, dan akhlak dengan metode bandongan dan sorogan, langsung di hadapan ustadz.",
     kurikulum: {
       pengantar:
-        "Kitab dipelajari bertahap dari yang paling dasar. Santri MTs memulai dari tingkat awal, santri MA melanjutkan ke tingkat lanjutan.",
+        "Kitab dipelajari bertahap dari yang paling dasar. Santri baru memulai dari tingkat awal, lalu naik tingkat sesuai kemampuannya.",
       kelompok: [
         {
           judul: "Fiqih",
@@ -201,28 +201,30 @@ export const program: Program[] = [
   },
   {
     ar: "المدرسة",
-    nama: "Madrasah formal",
-    deskripsi: "Jenjang MTs dan MA dengan kurikulum nasional, ijazah resmi, dan bimbingan masuk perguruan tinggi.",
+    nama: "Sekolah formal SMP IT",
+    deskripsi: "Sekolah menengah pertama Islam terpadu, kelas 7 sampai 9, dengan kurikulum nasional dan ijazah SMP.",
     kurikulum: {
-      pengantar: "Madrasah berjalan setiap pagi mengikuti kurikulum Kementerian Agama, sehingga ijazahnya setara SMP dan SMA.",
+      pengantar: "Sekolah berjalan setiap pagi. Pelajaran umum dipadukan dengan pembiasaan ibadah dan ilmu agama.",
       kelompok: [
         {
-          judul: "MTs, kelas 7 sampai 9",
+          judul: "Pelajaran umum",
           butir: [
-            { nama: "Mapel agama", ket: "Al-Qur'an Hadits, Akidah Akhlak, Fikih, SKI, Bahasa Arab" },
-            { nama: "Mapel umum", ket: "Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, PPKn" },
-            { nama: "Ujian akhir madrasah", ket: "Ijazah resmi MTs" },
+            { nama: "Matematika, IPA, dan IPS" },
+            { nama: "Bahasa Indonesia dan Bahasa Inggris" },
+            { nama: "Pendidikan Pancasila" },
+            { nama: "Informatika, PJOK, dan seni" },
           ],
         },
         {
-          judul: "MA, kelas 10 sampai 12",
+          judul: "Penguatan keislaman",
           butir: [
-            { nama: "Mapel agama", ket: "Tafsir, Hadits, Ushul Fikih, Ilmu Kalam, Bahasa Arab" },
-            { nama: "Mapel umum & peminatan", ket: "Sesuai Kurikulum Merdeka" },
-            { nama: "Bimbingan kuliah", ket: "Persiapan seleksi PTN dan PTKIN" },
+            { nama: "PAI dan Budi Pekerti", ket: "Akidah, akhlak, fikih, dan sejarah Islam" },
+            { nama: "Tahsin dan tahfidz", ket: "Terhubung dengan setoran hafalan di asrama" },
+            { nama: "Bahasa Arab", ar: "اللغة العربية" },
           ],
         },
       ],
+      catatan: "Lulusan dapat melanjutkan ke SMA, SMK, MA, atau pesantren lanjutan.",
     },
   },
 ];
@@ -230,7 +232,7 @@ export const program: Program[] = [
 export const jadwal: Kegiatan[] = [
   { waktu: "03.30", nama: "Qiyamul lail", keterangan: "Shalat malam dan munajat" },
   { waktu: "04.30", nama: "Shalat Subuh berjamaah", keterangan: "Dilanjutkan setoran hafalan" },
-  { waktu: "07.00", nama: "Madrasah formal", keterangan: "Kelas MTs dan MA" },
+  { waktu: "07.00", nama: "Sekolah formal", keterangan: "Kelas 7 sampai 9 SMP IT" },
   { waktu: "13.30", nama: "Istirahat siang" },
   { waktu: "15.30", nama: "Ngaji sorogan", keterangan: "Membaca kitab satu per satu di hadapan ustadz" },
   { waktu: "18.15", nama: "Maghrib dan ngaji bandongan" },
@@ -243,7 +245,7 @@ export const kabar: Kabar[] = [
   //   tanggal: "12 Desember 2026",
   //   tanggalISO: "2026-12-12",
   //   judul: "Pendaftaran santri baru 2027/2028 dibuka",
-  //   ringkasan: "Formulir, syarat berkas, dan jadwal tes masuk untuk jenjang MTs dan MA.",
+  //   ringkasan: "Formulir, syarat berkas, dan jadwal tes masuk untuk jenjang SMP IT.",
   //   href: "#kabar-1",
   // },
   // {

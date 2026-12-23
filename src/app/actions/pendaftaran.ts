@@ -35,7 +35,6 @@ export async function kirimPendaftaran(
     namaWali: teks(formData, "namaWali"),
     whatsapp: teks(formData, "whatsapp"),
     namaSantri: teks(formData, "namaSantri"),
-    jenjang: teks(formData, "jenjang"),
     kategori: teks(formData, "kategori"),
   };
 
@@ -49,7 +48,6 @@ export async function kirimPendaftaran(
   if (!wa) galat.whatsapp = "Nomor WhatsApp belum benar. Contoh: 0812 3456 7890.";
   if (nilai.namaSantri.length < 2) galat.namaSantri = "Tulis nama lengkap calon santri.";
   if (nilai.namaSantri.length > 100) galat.namaSantri = "Nama terlalu panjang, maksimal 100 huruf.";
-  if (!(JENJANG as readonly string[]).includes(nilai.jenjang)) galat.jenjang = "Pilih jenjang MTs atau MA.";
   if (!(KATEGORI as readonly string[]).includes(nilai.kategori)) galat.kategori = "Pilih santri putra atau putri.";
 
   if (Object.keys(galat).length > 0) {
@@ -73,7 +71,7 @@ export async function kirimPendaftaran(
     const res = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify({ token, ...nilai, whatsapp: wa }),
+      body: JSON.stringify({ token, ...nilai, jenjang: JENJANG, whatsapp: wa }),
       cache: "no-store",
       redirect: "follow",
       signal: AbortSignal.timeout(15_000),

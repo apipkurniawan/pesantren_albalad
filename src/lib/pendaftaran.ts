@@ -1,8 +1,9 @@
+/** Satu-satunya jenjang; tidak ditanyakan di formulir, tetapi tetap dicatat di kolom Jenjang Google Sheets. */
+export const JENJANG = "SMP IT";
 /** Pilihan formulir pendaftaran, dipakai bersama oleh formulir & Server Action. */
-export const JENJANG = ["MTs", "MA"] as const;
 export const KATEGORI = ["Putra", "Putri"] as const;
 
-export type NamaFieldPendaftaran = "namaWali" | "whatsapp" | "namaSantri" | "jenjang" | "kategori";
+export type NamaFieldPendaftaran = "namaWali" | "whatsapp" | "namaSantri" | "kategori";
 
 export type StatusPendaftaran = {
   status: "awal" | "sukses" | "galat";

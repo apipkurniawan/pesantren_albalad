@@ -3,7 +3,7 @@
 import { useActionState, useEffect, useRef } from "react";
 import { kirimPendaftaran } from "@/app/actions/pendaftaran";
 import { Button, Field, SelectField } from "@/components/ds";
-import { JENJANG, KATEGORI, type StatusPendaftaran } from "@/lib/pendaftaran";
+import { KATEGORI, type StatusPendaftaran } from "@/lib/pendaftaran";
 
 const awal: StatusPendaftaran = { status: "awal" };
 
@@ -71,21 +71,8 @@ export function FormPendaftaran({ className }: { className?: string }) {
           required
           defaultValue={v.namaSantri}
           error={g.namaSantri}
-          className="sm:col-span-2"
         />
         {/* key: React tidak memulihkan defaultValue <select> saat formulir di-reset */}
-        <SelectField
-          key={`jenjang-${state.percobaan ?? 0}`}
-          id="jenjang"
-          name="jenjang"
-          label="Jenjang"
-          pilihan={JENJANG}
-          placeholder="Pilih jenjang"
-          keterangan={{ MTs: "Setara SMP, kelas 7 sampai 9", MA: "Setara SMA, kelas 10 sampai 12" }}
-          required
-          defaultValue={v.jenjang ?? ""}
-          error={g.jenjang}
-        />
         <SelectField
           key={`kategori-${state.percobaan ?? 0}`}
           id="kategori"

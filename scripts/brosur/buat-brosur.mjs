@@ -61,6 +61,7 @@ function cariChrome() {
 }
 
 // Ikon WhatsApp diambil dari komponen website agar sama persis
+const logo = `data:image/png;base64,${fs.readFileSync(path.join(root, "public/logo/logo-al-balad.png")).toString("base64")}`;
 const waPath = fs.readFileSync(path.join(root, "src/components/ds/whatsapp.tsx"), "utf8").match(/d="(M17\.472[^"]+)"/)[1];
 
 // Latar halaman kitab: baris-baris istilah ilmu pesantren (sengaja bukan ayat Al-Qur'an)
@@ -83,6 +84,7 @@ const isi = (mode) =>
     .replaceAll("{{QR_DAFTAR}}", qrSvg(`${url}/#pendaftaran`, { latar: "#FAFBF8" }))
     .replaceAll("{{URL_TAMPIL}}", tampil)
     .replaceAll("{{WA_PATH}}", waPath)
+    .replaceAll("{{LOGO}}", logo)
     .replace(/\{\{LATAR\}\}/g, ((n = 0) => () => latarArab(++n * 7919))()) // pola beda tiap panel, sama di PDF & JPG
     .replaceAll("{{DRAF}}", draf ? `<div class="draf">Draf: QR masih memakai alamat contoh, jangan dicetak</div>` : "");
 

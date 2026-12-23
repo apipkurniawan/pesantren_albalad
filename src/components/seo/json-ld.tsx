@@ -24,7 +24,7 @@ export function JsonLdPesantren({ lokasi, kontak }: { lokasi: Lokasi; kontak: Ko
         alternateName: [situs.namaPendek, "نور الإيمان"],
         description: situs.deskripsi,
         url: `${situs.url}/`,
-        logo: `${situs.url}/apple-icon.png`,
+        logo: `${situs.url}/logo/logo-al-balad.png`,
         image: `${situs.url}/opengraph-image.png`,
         telephone: `+${kontak.nomor}`,
         address: {
