@@ -585,7 +585,8 @@
   margin-inline: -0.18em;
   padding-inline: 0.18em;
 }
-[data-tone="kertas"] .stabilo {
+[data-tone="kertas"] .stabilo,
+.bingkai-kitab .stabilo {
   --stabilo: color-mix(in oklab, var(--color-kertas-600) 45%, transparent);
 }
 [data-tone="tinta"] .stabilo {

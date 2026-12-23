@@ -1,4 +1,4 @@
-import type { FotoBanner, FotoHero, FotoKegiatan, Kabar, KataGandul, Kegiatan, KontakWhatsApp, Lokasi, Misi, Program } from "@/components/ds";
+import type { FotoBanner, FotoHero, FotoKegiatan, Kabar, KataGandul, Kegiatan, KontakWhatsApp, Lokasi, Misi, Program, TargetLulusanData } from "@/components/ds";
 
 /*
  * Konten contoh untuk home page. Semua angka, tanggal, dan nama kegiatan
@@ -69,6 +69,17 @@ export const misi: Misi[] = [
     isi: "Menciptakan lingkungan sekolah yang aman, bersih, islami, dan penuh kasih sayang, dimana guru menjadi teladan dan orang tua menjadi mitra utama pendidikan.",
   }
 ];
+
+/* Target lulusan SMP IT, dari pihak sekolah. */
+export const targetLulusan: TargetLulusanData = {
+  utama: { besar: "3 juz", isi: "Hafal Al-Qur'an minimal 3 juz dengan bacaan yang benar." },
+  lain: [
+    { judul: "Berbahasa Arab dan Inggris", isi: "Mampu memakai kedua bahasa untuk komunikasi dasar." },
+    { judul: "Shalat tertib, berakhlak mulia", isi: "Menjaga shalat 5 waktu dan berakhlak mulia kepada orang tua dan guru." },
+    { judul: "Lulus ke SMA/MA favorit", isi: "Melanjutkan sekolah dengan nilai akademik yang unggul." },
+    { judul: "Punya satu keterampilan hidup", isi: "Kepemimpinan, kewirausahaan, atau teknologi." },
+  ],
+};
 
 /*
  * Latar bagian profil (paling atas): rekaman drone area pesantren, berulang tanpa suara,
@@ -152,7 +163,7 @@ export const program: Program[] = [
           judul: "Hafalan",
           butir: [
             { nama: "Juz 30", ket: "Hafalan awal untuk semua santri" },
-            { nama: "Target pribadi", ket: "Ditetapkan bersama ustadz sesuai kemampuan" },
+            { nama: "Target pribadi", ket: "Minimal 3 juz saat lulus, tahapannya disesuaikan kemampuan" },
             { nama: "Setoran ziyadah", ket: "Setiap pagi ba'da Subuh" },
           ],
         },

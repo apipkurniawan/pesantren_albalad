@@ -70,6 +70,7 @@ bila JS mati atau `prefers-reduced-motion` aktif.
 | `LatarArab` | `latar-arab.tsx` | Tulisan Arab samar bergaya halaman kitab di balik section (`tone` terang/gelap, `fade` tengah/kiri/kanan). Induk wajib `relative isolate`. Isinya istilah ilmu, bukan ayat. Pakai hemat: hero, kegiatan, pendaftaran, footer |
 | `Banner` | `banner.tsx` | Pembuka berbingkai mihrab. Saat ini tidak dipakai di home page (data di `banner`, content/home.ts) |
 | `VisiMisi` | `visi-misi.tsx` | Visi sebagai pernyataan besar, misi berlabel kata kunci Arab (bukan nomor) |
+| `TargetLulusan` | `target-lulusan.tsx` | Satu capaian terukur ditonjolkan, sisanya kisi dua kolom; dipakai di dalam `HalamanKitab` |
 | `HeroFoto` | `hero-foto.tsx` | Section selebar layar dengan foto latar + gradasi gelap; memasang `data-tone="tinta"` sehingga Text, MaknaGandul, Catatan otomatis berwarna terang. Foto pinjaman wajib `kredit` |
 | `ProgramList` + kurikulum | `content.tsx`, `program-kurikulum.tsx` | Isi `kurikulum` pada program agar "Lihat kurikulum" membuka rincian (kelompok, butir dengan nama Arab opsional, catatan) |
 | `NavLinks`, `MobileMenu` | `nav-links.tsx` | Scroll-spy, menu mobile `<details>` |

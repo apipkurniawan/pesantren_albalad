@@ -3,6 +3,7 @@ import {
   Catatan,
   Container,
   GaleriKegiatan,
+  HalamanKitab,
   HeroFoto,
   LatarArab,
   Heading,
@@ -15,6 +16,7 @@ import {
   Section,
   SiteFooter,
   SiteHeader,
+  TargetLulusan,
   Text,
   TombolWhatsApp,
   VisiMisi,
@@ -23,7 +25,7 @@ import {
 } from "@/components/ds";
 import { FormPendaftaran } from "@/components/pendaftaran/form-pendaftaran";
 import { JsonLdPesantren } from "@/components/seo/json-ld";
-import { fotoKegiatan, fotoProfil, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, misi, program, visi } from "@/content/home";
+import { fotoKegiatan, fotoProfil, jadwal, kabar, kontakWhatsApp, kutipanHero, lokasi, misi, program, targetLulusan, visi } from "@/content/home";
 
 export default function HomePage() {
   return (
@@ -38,7 +40,14 @@ export default function HomePage() {
                 <>
                   <Catatan judul="Pendaftaran" urutan={4}>Santri baru 2027/2028 dibuka sampai 30 April 2027.</Catatan>
                   <Catatan judul="Jenjang" urutan={5}>SMP IT, putra dan putri dengan asrama terpisah.</Catatan>
-                  <Catatan judul="Kunjungan" urutan={6}>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</Catatan>
+                  <Catatan judul="Target lulusan" urutan={6}>
+                    Hafal minimal 3 juz dan lulus ke SMA/MA favorit.{" "}
+                    <br />
+                    <a href="#target-lulusan" className="font-bold text-kapur-50 underline decoration-1 underline-offset-4 hover:decoration-2">
+                      Lihat selengkapnya
+                    </a>
+                  </Catatan>
+                  {/* <Catatan judul="Kunjungan" urutan={7}>Wali santri dapat berkunjung setiap Ahad kedua dan keempat.</Catatan> */}
                 </>
               }
             >
@@ -74,7 +83,20 @@ export default function HomePage() {
           </Container>
         </Section>
 
-        <Section id="program">
+        <Section id="target-lulusan">
+          <Container>
+            <HalamanKitab className="relative isolate px-6 py-10 sm:px-10 md:px-14 md:py-14">
+              <LatarArab fade="tengah" seed={5} />
+              <Heading reveal stabilo>Target lulusan</Heading>
+              <Text reveal={2} className="mt-3 max-w-prose text-tinta-700">
+                Setelah tiga tahun di SMP IT Nurul Iman Al Balad, lulusan diharapkan mencapai hal-hal berikut.
+              </Text>
+              <TargetLulusan {...targetLulusan} className="mt-10" />
+            </HalamanKitab>
+          </Container>
+        </Section>
+
+        <Section tone="raised" id="program">
           <Container>
             <div className="max-w-prose">
               <Heading reveal stabilo>Yang dipelajari santri</Heading>
@@ -126,7 +148,7 @@ export default function HomePage() {
             <div>
               <Heading reveal stabilo>Pendaftaran santri baru 2027/2028</Heading>
               <Text reveal={2} className="mt-3 text-tinta-700">
-                Isi data singkat berikut. Panitia akan menghubungi Anda lewat WhatsApp untuk mengirim syarat berkas dan jadwal tes masuk.
+                Isi data singkat berikut. Panitia akan menghubungi Anda lewat WhatsApp.
               </Text>
             </div>
             <div {...reveal("naik", 3)}>
